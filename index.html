@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رصد الهلال</title>
+<meta name="claude:search" content="موقع تعليمي عربي موثّق بالمصادر عن رصد الأهلة لمن يخرج للتحري: الفلك وتحديات الرصد مع خلفية شرعية موجزة. يضم رسماً لغروب الشمس والهلال، ومحاكاة تفاعلية لعمر القمر والاستطالة وشكل الهلال، وشرحاً لمعايير الرؤية والأدلة الشرعية ومسائل الخلاف، وتحديات الرصد الميداني كالشفق والطقس والخلط بالكواكب، ونصائح عملية للراصد، ومحاكي سماء الغروب، وحاسبة رؤية بمعياري يالوب وعودة، ومقارنة تفاعلية بين المدن توضح لماذا يرى الغرب الهلال أولاً، ولعبة للتمييز بين الهلال والزهرة والغيوم، واختباراً قصيراً. تصميم داكن هادئ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#10141b;--deep:#0b0e14;--band:#171c25;--ink:#ece9e2;--mute:#9aa3b1;--acc:#8ab4f8;--moon:#f3efe4;--line:#2a313d;--tipbg:rgba(255,255,255,.06)}
+.night{--bg:#0b0e14;--band:#1b2230;--ink:#ece9e2;--mute:#9aa3b1;--acc:#8ab4f8;--moon:#f3efe4;--line:#2f3848;--tipbg:rgba(255,255,255,.06);color:var(--ink)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Noto Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:inherit;line-height:1.3;margin:0 0 .5em;font-weight:700}
+h2{font-size:clamp(24px,3.6vw,34px)}h3{font-size:20px}
+p{margin:0 0 1em;max-width:68ch}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute);font-size:18px}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(32px,5vw,46px);line-height:1.15}
+.hero svg{width:100%;height:auto;display:block;border-radius:14px}
+.tag{display:inline-block;background:var(--acc);color:#0b0e14;font-weight:600;padding:2px 12px;border-radius:20px;font-size:14px;margin-bottom:14px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <span class="tag">استعداداً لرمضان 1448هـ</span>
+   <h1>دليل راصد الهلال</h1>
+   <p class="lead">دليل لمن يخرج لتحرّي الهلال: متى يولد القمر، ومتى يمكن أن يُرى، وما الذي يصعّب رؤيته، وكيف تستعد للرصد. مع محاكٍ للسماء، وحاسبة للرؤية، ولعبة تدريب، واختبار قصير.</p>
+  </div>
+  <div class="explore"><svg viewBox="0 0 640 400" style="direction:ltr" role="img" aria-label="الأفق الغربي بعد غروب الشمس وفوقه هلال رفيع">
+   <defs>
+    <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070c18"/><stop offset=".4" stop-color="#14233d"/><stop offset=".66" stop-color="#3b4b66"/><stop offset=".8" stop-color="#8d7d7c"/><stop offset=".9" stop-color="#d59a6e"/><stop offset="1" stop-color="#f0bd86"/></linearGradient>
+    <radialGradient id="hglow" cx=".64" cy="1" r=".55"><stop offset="0" stop-color="#ffd9a6" stop-opacity=".55"/><stop offset=".5" stop-color="#f0a070" stop-opacity=".12"/><stop offset="1" stop-color="#f0a070" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hhaze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c090" stop-opacity="0"/><stop offset=".7" stop-color="#f3c090" stop-opacity=".22"/><stop offset="1" stop-color="#f3c090" stop-opacity="0"/></linearGradient>
+    <filter id="hblur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <filter id="rblur"><feGaussianBlur stdDeviation=".8"/></filter>
+   </defs>
+   <rect width="640" height="330" fill="url(#hsky)"/>
+   <rect width="640" height="330" fill="url(#hglow)"/>
+   <g><circle cx="152.3" cy="77.1" r="0.55" fill="#fff" opacity="0.54"/><circle cx="303.4" cy="83.9" r="0.9" fill="#fff" opacity="0.16"/><circle cx="536.0" cy="29.4" r="0.45" fill="#fff" opacity="0.32"/><circle cx="459.0" cy="76.5" r="0.9" fill="#fff" opacity="0.36"/><circle cx="409.0" cy="14.5" r="0.45" fill="#fff" opacity="0.76"/><circle cx="334.8" cy="115.2" r="0.35" fill="#fff" opacity="0.16"/><circle cx="612.8" cy="2.8" r="0.35" fill="#fff" opacity="0.77"/><circle cx="172.4" cy="86.5" r="0.7" fill="#fff" opacity="0.42"/><circle cx="589.5" cy="50.8" r="0.9" fill="#fff" opacity="0.41"/><circle cx="598.8" cy="143.7" r="0.35" fill="#fff" opacity="0.09"/><circle cx="316.7" cy="29.2" r="0.7" fill="#fff" opacity="0.65"/><circle cx="547.3" cy="55.2" r="0.7" fill="#fff" opacity="0.46"/><circle cx="341.8" cy="52.9" r="0.45" fill="#fff" opacity="0.63"/><circle cx="436.5" cy="154.5" r="0.55" fill="#fff" opacity="0.24"/><circle cx="429.6" cy="16.1" r="0.55" fill="#fff" opacity="0.81"/><circle cx="579.0" cy="81.7" r="0.45" fill="#fff" opacity="0.41"/><circle cx="632.4" cy="30.6" r="0.35" fill="#fff" opacity="0.25"/><circle cx="546.5" cy="167.8" r="0.35" fill="#fff" opacity="0.10"/><circle cx="42.6" cy="147.6" r="0.35" fill="#fff" opacity="0.13"/><circle cx="492.0" cy="142.4" r="0.35" fill="#fff" opacity="0.21"/><circle cx="487.4" cy="48.0" r="0.9" fill="#fff" opacity="0.36"/><circle cx="563.8" cy="165.7" r="0.9" fill="#fff" opacity="0.09"/><circle cx="23.0" cy="0.3" r="0.35" fill="#fff" opacity="0.64"/><circle cx="20.1" cy="20.6" r="0.7" fill="#fff" opacity="0.40"/><circle cx="168.6" cy="104.9" r="0.55" fill="#fff" opacity="0.23"/><circle cx="613.5" cy="147.5" r="0.7" fill="#fff" opacity="0.15"/><circle cx="556.7" cy="49.4" r="0.9" fill="#fff" opacity="0.53"/><circle cx="65.6" cy="164.0" r="0.9" fill="#fff" opacity="0.10"/><circle cx="405.9" cy="110.0" r="0.55" fill="#fff" opacity="0.26"/><circle cx="165.3" cy="36.0" r="0.55" fill="#fff" opacity="0.21"/><circle cx="265.7" cy="83.7" r="0.35" fill="#fff" opacity="0.30"/><circle cx="377.1" cy="12.4" r="0.55" fill="#fff" opacity="0.52"/><circle cx="434.7" cy="43.8" r="0.55" fill="#fff" opacity="0.58"/><circle cx="14.2" cy="4.4" r="0.35" fill="#fff" opacity="0.86"/><circle cx="160.7" cy="61.3" r="0.9" fill="#fff" opacity="0.46"/><circle cx="113.5" cy="19.0" r="0.55" fill="#fff" opacity="0.73"/><circle cx="169.0" cy="124.6" r="0.35" fill="#fff" opacity="0.31"/><circle cx="17.2" cy="81.7" r="0.45" fill="#fff" opacity="0.28"/><circle cx="142.4" cy="128.0" r="0.45" fill="#fff" opacity="0.18"/><circle cx="434.0" cy="97.0" r="0.35" fill="#fff" opacity="0.17"/><circle cx="206.1" cy="40.8" r="0.45" fill="#fff" opacity="0.43"/><circle cx="547.5" cy="16.9" r="0.55" fill="#fff" opacity="0.67"/><circle cx="139.5" cy="81.6" r="0.55" fill="#fff" opacity="0.24"/><circle cx="77.4" cy="74.4" r="0.45" fill="#fff" opacity="0.30"/><circle cx="535.2" cy="82.8" r="0.55" fill="#fff" opacity="0.29"/><circle cx="529.9" cy="7.0" r="0.9" fill="#fff" opacity="0.46"/><circle cx="83.0" cy="34.3" r="0.55" fill="#fff" opacity="0.46"/><circle cx="405.9" cy="34.1" r="0.9" fill="#fff" opacity="0.43"/><circle cx="589.2" cy="15.2" r="0.35" fill="#fff" opacity="0.52"/><circle cx="532.8" cy="91.8" r="0.9" fill="#fff" opacity="0.30"/><circle cx="608.1" cy="154.1" r="0.45" fill="#fff" opacity="0.07"/><circle cx="292.3" cy="117.6" r="0.9" fill="#fff" opacity="0.39"/><circle cx="348.1" cy="146.0" r="0.35" fill="#fff" opacity="0.25"/><circle cx="621.4" cy="10.8" r="0.45" fill="#fff" opacity="0.27"/><circle cx="578.3" cy="105.7" r="0.45" fill="#fff" opacity="0.42"/><circle cx="575.8" cy="83.2" r="0.35" fill="#fff" opacity="0.34"/><circle cx="77.3" cy="69.6" r="0.45" fill="#fff" opacity="0.46"/><circle cx="336.0" cy="54.0" r="0.9" fill="#fff" opacity="0.24"/><circle cx="80.3" cy="163.8" r="0.9" fill="#fff" opacity="0.13"/><circle cx="500.7" cy="43.7" r="0.45" fill="#fff" opacity="0.26"/><circle cx="568.1" cy="10.7" r="0.45" fill="#fff" opacity="0.73"/><circle cx="589.9" cy="128.4" r="0.35" fill="#fff" opacity="0.22"/><circle cx="365.4" cy="51.7" r="0.55" fill="#fff" opacity="0.31"/><circle cx="395.6" cy="72.6" r="0.35" fill="#fff" opacity="0.37"/><circle cx="497.0" cy="0.0" r="0.35" fill="#fff" opacity="0.75"/><circle cx="29.6" cy="3.4" r="0.7" fill="#fff" opacity="0.87"/><circle cx="546.8" cy="7.0" r="0.9" fill="#fff" opacity="0.55"/><circle cx="100.5" cy="5.5" r="0.7" fill="#fff" opacity="0.65"/><circle cx="375.4" cy="45.2" r="0.45" fill="#fff" opacity="0.70"/><circle cx="274.4" cy="11.7" r="0.35" fill="#fff" opacity="0.68"/></g>
+   <rect y="270" width="640" height="60" fill="url(#hhaze)"/>
+   <path d="M0 314.6 L4.0 314.4 L8.0 315.6 L12.0 315.6 L16.0 314.8 L20.0 315.1 L24.0 315.4 L28.0 315.7 L32.0 315.5 L36.0 315.4 L40.0 315.2 L44.0 315.5 L48.0 314.9 L52.0 314.9 L56.0 314.2 L60.0 313.7 L64.0 313.8 L68.0 314.5 L72.0 314.7 L76.0 314.9 L80.0 315.3 L84.0 315.3 L88.0 314.1 L92.0 314.5 L96.0 314.4 L100.0 313.5 L104.0 314.6 L108.0 314.8 L112.0 315.4 L116.0 315.7 L120.0 315.4 L124.0 315.6 L128.0 315.1 L132.0 314.3 L136.0 314.6 L140.0 315.3 L144.0 314.2 L148.0 314.3 L152.0 314.3 L156.0 313.7 L160.0 313.6 L164.0 313.0 L168.0 314.0 L172.0 311.2 L176.0 310.8 L180.0 314.1 L184.0 311.4 L188.0 311.6 L192.0 312.8 L196.0 312.5 L200.0 312.7 L204.0 310.7 L208.0 312.5 L212.0 310.9 L216.0 313.2 L220.0 310.8 L224.0 310.9 L228.0 313.1 L232.0 312.9 L236.0 311.8 L240.0 312.6 L244.0 313.4 L248.0 314.3 L252.0 313.8 L256.0 312.2 L260.0 314.3 L264.0 311.2 L268.0 313.9 L272.0 311.6 L276.0 314.0 L280.0 312.1 L284.0 313.1 L288.0 313.9 L292.0 314.0 L296.0 313.8 L300.0 314.2 L304.0 315.0 L308.0 315.5 L312.0 315.7 L316.0 316.4 L320.0 316.9 L324.0 316.5 L328.0 318.2 L332.0 318.4 L336.0 319.0 L340.0 317.2 L344.0 319.0 L348.0 317.0 L352.0 319.1 L356.0 318.0 L360.0 317.9 L364.0 320.6 L368.0 317.5 L372.0 319.1 L376.0 320.3 L380.0 317.8 L384.0 317.6 L388.0 319.9 L392.0 318.4 L396.0 319.7 L400.0 317.2 L404.0 318.7 L408.0 317.9 L412.0 320.3 L416.0 317.6 L420.0 321.6 L424.0 317.2 L428.0 320.4 L432.0 317.2 L436.0 318.3 L440.0 320.9 L444.0 317.9 L448.0 318.0 L452.0 320.1 L456.0 318.5 L460.0 317.0 L464.0 319.6 L468.0 317.0 L472.0 316.6 L476.0 317.0 L480.0 317.4 L484.0 317.5 L488.0 316.6 L492.0 316.9 L496.0 316.4 L500.0 316.9 L504.0 317.2 L508.0 317.0 L512.0 317.2 L516.0 317.2 L520.0 317.6 L524.0 317.7 L528.0 317.6 L532.0 317.2 L536.0 318.4 L540.0 317.5 L544.0 316.9 L548.0 317.6 L552.0 318.4 L556.0 316.7 L560.0 317.5 L564.0 317.2 L568.0 317.4 L572.0 316.7 L576.0 318.1 L580.0 316.8 L584.0 317.1 L588.0 316.7 L592.0 316.2 L596.0 316.5 L600.0 316.2 L604.0 316.2 L608.0 316.2 L612.0 316.4 L616.0 316.4 L620.0 317.2 L624.0 317.0 L628.0 317.5 L632.0 317.2 L636.0 316.9 L640.0 316.2 V400 H0Z" fill="#1a2130" filter="url(#rblur)"/>
+   <path d="M0 325.0 L2.9 325.2 L5.8 325.4 L8.7 325.6 L11.6 325.9 L14.5 326.0 L17.5 326.0 L20.4 326.1 L23.3 326.3 L26.2 326.3 L29.1 326.5 L32.0 326.2 L34.9 326.5 L37.8 326.4 L40.7 326.8 L43.6 326.9 L46.5 326.3 L49.5 326.5 L52.4 326.5 L55.3 327.0 L58.2 326.7 L61.1 326.2 L64.0 326.5 L66.9 326.2 L69.8 326.4 L72.7 326.2 L75.6 326.2 L78.5 326.9 L81.5 326.4 L84.4 326.5 L87.3 327.5 L90.2 327.5 L93.1 326.8 L96.0 327.8 L98.9 327.2 L101.8 327.4 L104.7 326.7 L107.6 327.8 L110.5 327.4 L113.5 328.0 L116.4 328.0 L119.3 327.0 L122.2 327.2 L125.1 326.9 L128.0 326.8 L130.9 326.7 L133.8 327.1 L136.7 327.6 L139.6 326.4 L142.5 327.4 L145.5 326.8 L148.4 326.6 L151.3 327.0 L154.2 326.6 L157.1 326.5 L160.0 326.6 L162.9 326.9 L165.8 326.3 L168.7 327.3 L171.6 326.3 L174.5 327.2 L177.5 327.3 L180.4 326.3 L183.3 327.3 L186.2 326.8 L189.1 327.1 L192.0 326.4 L194.9 326.5 L197.8 326.8 L200.7 328.5 L203.6 327.1 L206.5 328.7 L209.5 329.5 L212.4 329.8 L215.3 328.0 L218.2 328.2 L221.1 328.8 L224.0 329.8 L226.9 327.3 L229.8 329.6 L232.7 329.8 L235.6 330.0 L238.5 327.0 L241.5 330.3 L244.4 327.2 L247.3 328.2 L250.2 329.2 L253.1 330.4 L256.0 328.2 L258.9 330.3 L261.8 328.8 L264.7 327.9 L267.6 327.9 L270.5 327.3 L273.5 327.0 L276.4 327.1 L279.3 328.6 L282.2 329.5 L285.1 327.2 L288.0 326.9 L290.9 329.8 L293.8 328.5 L296.7 328.1 L299.6 327.6 L302.5 328.8 L305.5 329.5 L308.4 328.2 L311.3 328.0 L314.2 326.9 L317.1 329.1 L320.0 326.7 L322.9 327.8 L325.8 328.5 L328.7 326.8 L331.6 328.1 L334.5 328.4 L337.5 327.6 L340.4 327.7 L343.3 326.5 L346.2 326.7 L349.1 326.2 L352.0 326.2 L354.9 325.9 L357.8 325.5 L360.7 324.7 L363.6 324.5 L366.5 324.0 L369.5 324.7 L372.4 324.5 L375.3 323.9 L378.2 324.4 L381.1 324.8 L384.0 324.4 L386.9 325.0 L389.8 324.3 L392.7 322.5 L395.6 322.3 L398.5 323.2 L401.5 323.6 L404.4 324.0 L407.3 324.9 L410.2 324.3 L413.1 322.7 L416.0 322.6 L418.9 324.2 L421.8 323.1 L424.7 323.1 L427.6 323.4 L430.5 323.4 L433.5 323.0 L436.4 324.1 L439.3 322.9 L442.2 324.2 L445.1 323.4 L448.0 322.2 L450.9 322.5 L453.8 324.0 L456.7 321.5 L459.6 322.7 L462.5 323.0 L465.5 325.1 L468.4 323.2 L471.3 324.2 L474.2 322.7 L477.1 323.4 L480.0 322.1 L482.9 322.7 L485.8 322.2 L488.7 323.9 L491.6 323.0 L494.5 322.8 L497.5 322.8 L500.4 324.4 L503.3 323.5 L506.2 323.7 L509.1 324.4 L512.0 324.1 L514.9 324.3 L517.8 325.0 L520.7 325.0 L523.6 325.5 L526.5 324.7 L529.5 324.6 L532.4 325.2 L535.3 325.0 L538.2 325.0 L541.1 325.1 L544.0 325.6 L546.9 325.1 L549.8 325.3 L552.7 325.2 L555.6 325.3 L558.5 325.0 L561.5 324.6 L564.4 324.6 L567.3 324.3 L570.2 325.5 L573.1 325.2 L576.0 324.5 L578.9 324.1 L581.8 325.0 L584.7 324.2 L587.6 324.4 L590.5 325.5 L593.5 324.8 L596.4 325.3 L599.3 325.6 L602.2 325.4 L605.1 325.2 L608.0 325.4 L610.9 325.4 L613.8 325.6 L616.7 325.0 L619.6 325.2 L622.5 325.1 L625.5 325.2 L628.4 325.6 L631.3 325.3 L634.2 325.9 L637.1 325.7 L640.0 325.8 V400 H0Z" fill="#07090e"/>
+   <g transform="rotate(-28 300 170)"><circle cx="300" cy="170" r="12" fill="#9fb2cc" opacity=".07"/><path d="M288 170 A12 12 0 0 0 312 170 A12 10.80 0 0 1 288 170Z" fill="#fff3d6" opacity=".55" filter="url(#hblur)"/><path d="M288 170 A12 12 0 0 0 312 170 A12 10.80 0 0 1 288 170Z" fill="#fbf4e2"/></g>
+   <g stroke="#e9e4d6" stroke-opacity=".45" fill="none" stroke-width="1">
+    <path d="M300 184 V322" stroke-dasharray="2 4"/>
+    <path d="M308 178 L404 340" stroke-dasharray="1 4"/>
+    <circle cx="410" cy="352" r="12" stroke-dasharray="2 3"/>
+    <path d="M286 160 L250 132 H222"/>
+   </g>
+   <circle cx="300" cy="170" r="1.5" fill="#e9e4d6" opacity="0"/>
+   <g font-size="13" fill="#d3d8e0">
+    <text class="hot" tabindex="0" role="button" data-tip="الجزء المضيء من القمر الذي نراه بعد الاقتران. تقوّسه متجه دائماً نحو الشمس، أي نحو موضع الغروب." x="218" y="128" text-anchor="end">الهلال</text>
+    <text class="hot" tabindex="0" role="button" data-tip="زاوية القمر فوق الأفق. كلما ارتفع ابتعد عن الهواء الكثيف والغبار قرب الأفق، وطال بقاؤه بعد الغروب." x="292" y="262" text-anchor="end">ارتفاع القمر</text>
+    <text class="hot" tabindex="0" role="button" data-tip="البعد الزاوي بين مركزي القمر والشمس. تزداد نحو 12° يومياً، وهي التي تحدد سماكة الهلال." x="364" y="246">الاستطالة</text>
+    <text class="hot" tabindex="0" role="button" data-tip="كلما انخفضت الشمس أعتمت السماء فظهر الهلال، لكن القمر ينخفض معها في الوقت نفسه. أفضل لحظة بين الأمرين." x="430" y="378">الشمس تحت الأفق</text>
+    <text class="hot" tabindex="0" role="button" data-tip="اختر أفقاً منخفضاً مكشوفاً: الهلال الفتي لا يرتفع إلا درجات قليلة، فالمباني والأشجار تحجبه بسهولة." x="16" y="350" fill="#9aa3b1">الأفق الغربي</text>
+   </g>
+  </svg><p class="tip" aria-live="polite"></p></div>
+ </div>
+</header>
+
+<style>
+.hot{cursor:pointer}.hot:focus{outline:none}.hot:hover,.hot:focus-visible,.hot.on{fill:#f08a5d;text-decoration:underline}
+.tip{min-height:3.4em;margin:10px 0 0;background:var(--tipbg);border-radius:12px;padding:10px 14px;font-size:15px;color:var(--ink)}
+.tip:empty::before{content:"اضغط على أي عنوان في الرسم لشرحه.";color:var(--mute)}
+</style>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;padding:8px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:22px;font-size:15px;white-space:nowrap}
+nav a:hover{background:var(--band)}
+nav a.lang{border:1px solid var(--line)}
+nav a.on{background:var(--acc);color:#0b0e14}
+</style>
+<nav><div class="scroll">
+ <a href="#birth">ولادة الهلال</a><a href="#criteria">معايير الرؤية</a><a href="#skysim">محاكي السماء</a><a href="#calc">حاسبة الرؤية</a><a href="#west">لماذا الغرب؟</a><a href="#challenges">تحديات الرصد</a><a href="#game">أين الهلال؟</a><a href="#observe">كيف ترصد</a><a href="#sharia">خلفية شرعية</a><a href="#quiz">اختبر نفسك</a><a href="#refs">المصادر</a><a href="en.html" lang="en" class="lang">English</a>
+</div></nav>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:24px}
+.panel{background:var(--band);border-radius:16px;padding:20px}
+.panel svg{width:100%;height:auto;display:block}
+.ctl label{display:block;font-weight:600;margin-bottom:6px}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.stat b{display:block;font-size:28px;font-family:"Noto Sans Arabic",Tahoma,sans-serif;color:var(--moon)}
+.stat span{color:var(--mute);font-size:14px}
+.verdict{border-radius:12px;padding:12px 14px;font-weight:600}
+.note{color:var(--mute);font-size:14px}
+@media(max-width:760px){.sim{grid-template-columns:1fr}}
+</style>
+<section class="band" id="birth">
+ <div class="wrap">
+  <h2>الهلال لا يولد مرئياً</h2>
+  <p>عند <strong>الاقتران</strong> (المحاق) يقع القمر بين الأرض والشمس فيكون وجهه المضيء بعيداً عنّا. ثم يبتعد شرقاً عن الشمس بنحو 12 درجة يومياً في المتوسط (360 درجة ÷ 29.53 يوماً، وهو طول الشهر القمري الوسطي)، فيتّسع الجزء المضيء تدريجياً. الزاوية بين الشمس والقمر كما نراها تسمّى <strong>الاستطالة</strong>، وهي من أهم ما يحدّد سماكة الهلال وإمكانية رؤيته.<sup><a href="#r1">١</a></sup></p>
+  <div class="sim">
+   <div class="panel explore night" style="background:var(--deep)">
+    <svg id="orbit" viewBox="0 0 420 260" style="direction:ltr" role="img" aria-label="منظر علوي للشمس والأرض والقمر">
+     <defs>
+      <radialGradient id="osun"><stop offset="0" stop-color="#fffaf0"/><stop offset=".35" stop-color="#ffe2a8"/><stop offset=".6" stop-color="#f6b46a" stop-opacity=".35"/><stop offset="1" stop-color="#f6b46a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="oearth" cx=".35" cy=".4"><stop offset="0" stop-color="#5d8fc9"/><stop offset=".7" stop-color="#244a7a"/><stop offset="1" stop-color="#132a48"/></radialGradient>
+     </defs>
+     <g><circle cx="190.0" cy="122.3" r="0.7" fill="#fff" opacity="0.34"/><circle cx="359.1" cy="30.0" r="0.9" fill="#fff" opacity="0.51"/><circle cx="257.9" cy="29.2" r="0.7" fill="#fff" opacity="0.41"/><circle cx="38.1" cy="197.6" r="0.35" fill="#fff" opacity="0.25"/><circle cx="166.4" cy="92.9" r="0.9" fill="#fff" opacity="0.48"/><circle cx="261.7" cy="204.6" r="0.35" fill="#fff" opacity="0.11"/><circle cx="79.9" cy="41.1" r="0.35" fill="#fff" opacity="0.66"/><circle cx="137.0" cy="131.2" r="0.45" fill="#fff" opacity="0.35"/><circle cx="268.9" cy="105.5" r="0.35" fill="#fff" opacity="0.37"/><circle cx="116.8" cy="259.2" r="0.35" fill="#fff" opacity="0.14"/><circle cx="132.4" cy="38.4" r="0.55" fill="#fff" opacity="0.24"/><circle cx="236.5" cy="14.4" r="0.35" fill="#fff" opacity="0.76"/><circle cx="162.3" cy="245.9" r="0.35" fill="#fff" opacity="0.09"/><circle cx="389.4" cy="5.6" r="0.7" fill="#fff" opacity="0.87"/><circle cx="166.9" cy="8.7" r="0.45" fill="#fff" opacity="0.74"/><circle cx="113.3" cy="10.9" r="0.55" fill="#fff" opacity="0.25"/><circle cx="172.2" cy="234.2" r="0.45" fill="#fff" opacity="0.11"/><circle cx="42.4" cy="6.7" r="0.7" fill="#fff" opacity="0.36"/><circle cx="234.9" cy="91.4" r="0.45" fill="#fff" opacity="0.64"/><circle cx="323.2" cy="84.0" r="0.7" fill="#fff" opacity="0.24"/><circle cx="176.7" cy="34.8" r="0.55" fill="#fff" opacity="0.72"/><circle cx="409.4" cy="131.7" r="0.35" fill="#fff" opacity="0.23"/><circle cx="165.6" cy="211.9" r="0.9" fill="#fff" opacity="0.11"/><circle cx="415.5" cy="34.9" r="0.55" fill="#fff" opacity="0.23"/><circle cx="256.3" cy="204.2" r="0.7" fill="#fff" opacity="0.11"/><circle cx="37.8" cy="128.9" r="0.45" fill="#fff" opacity="0.16"/><circle cx="154.8" cy="140.3" r="0.45" fill="#fff" opacity="0.50"/><circle cx="203.2" cy="126.5" r="0.7" fill="#fff" opacity="0.23"/><circle cx="64.7" cy="229.5" r="0.9" fill="#fff" opacity="0.12"/><circle cx="79.7" cy="175.6" r="0.9" fill="#fff" opacity="0.17"/><circle cx="399.1" cy="220.9" r="0.9" fill="#fff" opacity="0.10"/><circle cx="19.9" cy="14.6" r="0.9" fill="#fff" opacity="0.84"/><circle cx="100.1" cy="164.9" r="0.55" fill="#fff" opacity="0.26"/><circle cx="380.0" cy="103.1" r="0.9" fill="#fff" opacity="0.25"/><circle cx="302.5" cy="8.0" r="0.45" fill="#fff" opacity="0.55"/><circle cx="274.5" cy="138.5" r="0.35" fill="#fff" opacity="0.25"/><circle cx="385.3" cy="32.9" r="0.35" fill="#fff" opacity="0.27"/><circle cx="172.8" cy="42.7" r="0.35" fill="#fff" opacity="0.32"/><circle cx="154.9" cy="125.8" r="0.45" fill="#fff" opacity="0.19"/><circle cx="58.1" cy="92.2" r="0.55" fill="#fff" opacity="0.49"/></g>
+     <circle cx="300" cy="130" r="90" fill="none" stroke="#e9e4d6" stroke-opacity=".18" stroke-dasharray="2 4"/>
+     <circle cx="30" cy="130" r="40" fill="url(#osun)"/>
+     <circle cx="300" cy="130" r="15" fill="url(#oearth)"/>
+     <path d="M300 115 A15 15 0 0 1 300 145Z" fill="#04060a" opacity=".7"/>
+     <text class="hot" tabindex="0" role="button" data-tip="من الأرض نرى القمر والشمس في اتجاهين، والزاوية بينهما هي الاستطالة." x="300" y="166" fill="#aab3c2" font-size="13" text-anchor="middle">الأرض</text>
+     <text class="hot" tabindex="0" role="button" data-tip="الشمس تضيء نصف القمر دائماً، وما نراه من هذا النصف يعتمد على موقع القمر في مداره." x="30" y="186" fill="#aab3c2" font-size="13" text-anchor="middle">الشمس</text>
+     <line x1="300" y1="130" x2="70" y2="130" stroke="#f0bd86" stroke-opacity=".45" stroke-dasharray="1 4"/>
+     <line id="mline" x1="300" y1="130" x2="210" y2="130" stroke="#e9e4d6" stroke-opacity=".45" stroke-dasharray="1 4"/>
+     <path id="arc" fill="none" stroke="#8ab4f8" stroke-width="1.2"/>
+     <g id="mbody"><circle r="7" fill="#2b313c"/><path id="mlit" fill="#ece6d6"/></g>
+     <text class="hot" tabindex="0" role="button" data-tip="يحتاج القمر في المتوسط 29.53 يوماً ليعود إلى الطور نفسه، من محاق إلى محاق أو من هلال إلى هلال، وهذا هو طول الشهر القمري." id="mlabel" fill="#d3d8e0" font-size="13" text-anchor="middle">القمر</text>
+    </svg><p class="tip" aria-live="polite"></p>
+   </div>
+   <div class="panel ctl">
+    <label for="age">عمر القمر بعد الاقتران: <span id="ageTxt"></span></label>
+    <input id="age" type="range" min="0" max="72" step="1" value="20">
+    <svg id="cres" viewBox="0 0 200 120" role="img" aria-label="شكل الهلال كما يُرى"><rect width="200" height="120" rx="12" fill="#0b0e14"/><path id="cpath" fill="#f6efd9"/><circle cx="100" cy="55" r="44" fill="none" stroke="#4a5288" stroke-dasharray="2 4"/></svg>
+    <div class="stats">
+     <div class="stat"><b id="elTxt"></b><span>الاستطالة التقريبية</span></div>
+     <div class="stat"><b id="frTxt"></b><span>نسبة الجزء المضيء</span></div>
+    </div>
+    <div class="verdict" id="verdict"></div>
+    <p class="note" style="margin-top:10px">تقدير تعليمي مبسّط يعتمد على الاستطالة وحدها بمعدل وسطي. في الواقع قد تصل الاستطالة عند الاقتران إلى نحو 5 درجات بسبب ميل مدار القمر،<sup><a href="#r3">٣</a></sup> وتؤثر عوامل أخرى كالارتفاع والمكث والجو وموقع الراصد.</p>
+    <p class="note" style="margin-top:6px">طريقة الحساب، حيث e الاستطالة، وt عمر القمر بالساعات، وk نسبة الجزء المضيء، و0.508° في الساعة هي 360° ÷ 29.53 يوماً:<bdi dir="ltr" style="display:block;text-align:right;margin-top:4px">e ≈ t × 0.508°</bdi><bdi dir="ltr" style="display:block;text-align:right">k = (1 − cos e) / 2</bdi></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+#criteria{background:var(--bg)}
+.fac{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:20px}
+.fac div{background:var(--bg);border-radius:14px;padding:18px}
+.fac h3{color:var(--moon)}
+.fac p{margin:0;color:var(--mute);font-size:16px}
+.scale{margin-top:32px}
+.row{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;align-items:center;margin-bottom:10px;font-size:15px}
+.bar{height:30px;border-radius:8px;display:flex;align-items:center;padding-inline:10px;color:#10202a;font-weight:600;font-size:14px}
+</style>
+<section class="band" id="criteria">
+ <div class="wrap">
+  <h2>ما الذي يجعل الهلال مرئياً؟</h2>
+  <p>لا يكفي أن يولد القمر فلكياً؛ يجب أن يكون الهلال أشدّ لمعاناً من وهج الشفق حوله. لذلك وضع الفلكيون معايير تجمع عدة عوامل، أشهرها معيار <strong>يالوب</strong> (1997) المبني على 295 رؤية موثّقة،<sup><a href="#r5">٥</a></sup> ومعيار <strong>عودة</strong> (2004) المبني على 737 رصداً، نصفها تقريباً من المشروع الإسلامي لرصد الأهلة.<sup><a href="#r6">٦</a></sup></p>
+  <div class="fac">
+   <div><h3>عمر القمر</h3><p>الوقت منذ الاقتران حتى غروب الشمس عند الراصد. أصغر هلال رُصد بالعين المجردة كان عمره 15 ساعة و32 دقيقة (ستيفن أوميرا، مايو 1990)، وبالمنظار 11 ساعة و40 دقيقة (محسن ميرسعيد، 2002). وهي حالات استثنائية.<sup><a href="#r1">١</a></sup></p></div>
+   <div><h3>المكث</h3><p>المدة بين غروب الشمس وغروب القمر. إن غرب القمر قبل الشمس فالرؤية مستحيلة، والمكث القصير جداً لا يترك وقتاً للرصد. وهو مع العمر من أقدم المعايير المستعملة.<sup><a href="#r5">٥</a></sup></p></div>
+   <div><h3>الاستطالة</h3><p>البعد الزاوي بين القمر والشمس. قدّر دانجون في الثلاثينيات أن الهلال لا يُرى أصلاً دون نحو 7 درجات،<sup><a href="#r1">١</a>،<a href="#r2">٢</a></sup> وراجعه فاتوحي وزملاؤه إلى نحو 7.5 درجات.<sup><a href="#r3">٣</a></sup></p></div>
+   <div><h3>ارتفاع القمر</h3><p>كلما ارتفع عن الأفق وقت الرصد ابتعد عن الغبار والرطوبة قرب الأفق، وزاد الفرق بين لمعانه ولمعان السماء.</p></div>
+   <div><h3>عرض الهلال</h3><p>سماكة الجزء المضيء في المنتصف، وتُقاس بالدقائق القوسية. يجمعها معيارا يالوب وعودة مع «قوس الرؤية»، أي فرق الارتفاع بين القمر والشمس.<sup><a href="#r5">٥</a>،<a href="#r6">٦</a></sup></p></div>
+   <div><h3>الجو والراصد</h3><p>الغيوم والغبار والتلوث الضوئي، وخبرة الراصد وحدّة بصره، واستعمال المنظار أو التلسكوب كلها تغيّر النتيجة.<sup><a href="#r8">٨</a></sup></p></div>
+  </div>
+  <div class="scale">
+   <h3>تقريب بحسب الاستطالة</h3>
+   <div class="row"><span>أقل من 7.5°</span><div class="bar" style="width:25%;background:#8a4b3c;color:#f6efd9">مستحيلة</div></div>
+   <div class="row"><span>7.5° إلى 10.5°</span><div class="bar" style="width:60%;background:#d07a52">نادرة جداً، وتحتاج غالباً منظاراً</div></div>
+   <div class="row"><span>أكثر من 10.5°</span><div class="bar" style="width:100%;background:#e9e4d6;color:#10141b">ممكنة في ظروف جيدة، وتسهل كلما زادت</div></div>
+   <p class="note">الحد الأدنى من فاتوحي وزملائه،<sup><a href="#r3">٣</a></sup> والحد العملي 10.5° من إلياس،<sup><a href="#r4">٤</a></sup> ورؤية أوميرا القياسية بالعين كانت على استطالة 9.1°.<sup><a href="#r7">٧</a></sup> حدود تقريبية للتعليم، وتختلف بحسب الارتفاع والمكث والمعيار المستخدم.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+#skysim{background:var(--band)}
+.skyg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:20px;align-items:start}
+canvas{display:block;width:100%;border-radius:14px;touch-action:manipulation}
+.ctl2{display:grid;gap:6px}
+.ctl2 label{font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.ctl2 label output{color:var(--moon);font-weight:400}
+.ro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.ro div{background:var(--band);border-radius:10px;padding:8px 10px}
+.ro b{display:block;font-family:"Noto Sans Arabic",Tahoma,sans-serif;font-size:20px;color:var(--moon)}
+.ro span{font-size:13px;color:var(--mute)}
+.chk{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px;font-size:15px}
+.chk label{display:flex;align-items:center;gap:6px;min-height:44px;font-weight:400}
+.chk input{width:20px;height:20px;accent-color:var(--acc)}
+.btn2{font:inherit;font-size:15px;background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:22px;padding:8px 16px;min-height:44px;cursor:pointer}
+.btn2:hover{border-color:var(--acc)}
+@media(max-width:860px){.skyg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skysim">
+ <div class="wrap">
+  <h2>جرّب بنفسك: السماء بعد الغروب</h2>
+  <p>حرّك الوقت بعد الغروب وراقب ما يحدث: السماء تعتم فيظهر الهلال، لكن القمر ينخفض في الوقت نفسه حتى يغرب. غيّر عمر القمر وزاوية مساره مع الأفق وصفاء الجو، وابحث عن أفضل لحظة للرؤية.</p>
+  <div class="skyg">
+   <div>
+    <canvas id="skyc" role="img" aria-label="محاكاة السماء الغربية بعد الغروب"></canvas>
+    <div class="verdict" id="sVerd" style="margin-top:12px"></div>
+   </div>
+   <div class="panel ctl2">
+    <label for="sT">الوقت بعد الغروب <output id="oT"></output></label>
+    <input id="sT" type="range" min="0" max="75" step="1" value="20">
+    <label for="sAge">عمر القمر عند الغروب <output id="oAge"></output></label>
+    <input id="sAge" type="range" min="6" max="48" step="0.5" value="22">
+    <label for="sAng">زاوية مسار القمر مع الأفق <output id="oAng"></output></label>
+    <input id="sAng" type="range" min="15" max="85" step="1" value="60">
+    <label for="sHz">الغبار والرطوبة قرب الأفق <output id="oHz"></output></label>
+    <input id="sHz" type="range" min="0" max="2" step="1" value="0">
+    <div class="chk">
+     <label><input type="checkbox" id="sBino"> بالمنظار</label>
+     <label><input type="checkbox" id="sPos"> أظهر موضع القمر</label>
+    </div>
+    <div class="ro">
+     <div><b id="rS"></b><span>انخفاض الشمس</span></div>
+     <div><b id="rH"></b><span>ارتفاع القمر</span></div>
+     <div><b id="rL"></b><span>المكث</span></div>
+     <div><b id="rE"></b><span>الاستطالة</span></div>
+     <div><b id="rW"></b><span>عرض الهلال</span></div>
+     <div><b id="rB"></b><span>أفضل وقت بعد الغروب</span></div>
+    </div>
+    <button class="btn2" id="toCalc" style="margin-top:12px">انقل القيم إلى حاسبة الرؤية</button>
+    <p class="note" id="toCalcMsg" style="margin:6px 0 0;color:var(--moon)" aria-live="polite"></p>
+   </div>
+  </div>
+  <p class="note" style="margin-top:14px">محاكاة تعليمية مبسّطة (الهلال مكبَّر في الرسم ليظهر): يُفترض أن الشمس والقمر ينخفضان بنحو 0.18 درجة في الدقيقة (عرض جغرافي متوسط)، وأن الاستطالة تزداد بمعدلها الوسطي، وتعتمد قوة الظهور على معيار عودة<sup><a href="#r6">٦</a></sup> مع عامل لوهج الشفق والارتفاع. لا تصلح للتنبؤ برؤية حقيقية.</p>
+ </div>
+</section>
+
+<style>
+#calc{background:var(--bg)}
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;margin-top:20px;align-items:start}
+.num{display:flex;gap:10px;align-items:center}
+.num input[type=number]{width:6.5em;font:inherit;font-size:16px;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:8px;min-height:44px}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.scl{direction:ltr;position:relative;height:34px;border-radius:8px;overflow:hidden;display:flex;margin:8px 0 4px}
+.scl span{height:100%}
+.mk{position:absolute;top:-4px;width:4px;height:42px;background:var(--ink);border-radius:2px;transform:translateX(-2px);transition:left .2s}
+.res{background:var(--band);border-radius:14px;padding:16px 18px;margin-bottom:14px}
+.res h3{margin-bottom:.2em}
+.res .cls{font-weight:600;color:var(--moon);font-size:18px}
+.res .val{color:var(--mute);font-size:14px}
+.ends{direction:ltr;display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+@media(max-width:860px){.cg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="calc">
+ <div class="wrap">
+  <h2>حاسبة الرؤية</h2>
+  <p>أدخل استطالة القمر وقوس الرؤية (فرق الارتفاع بين القمر والشمس في وقت الرصد)، فتحسب الصفحة عرض الهلال ثم تصنيفه وفق معياري عودة<sup><a href="#r6">٦</a></sup> ويالوب.<sup><a href="#r5">٥</a></sup> تجد هذه القيم في برامج الفلك أو مواقع التوقعات.</p>
+  <div class="cg">
+   <div class="panel ctl2">
+    <label for="cE">الاستطالة (ARCL) <output id="oCE"></output></label>
+    <div class="num"><input id="cE" type="range" min="0" max="30" step="0.1" value="10"><input id="cEn" type="number" min="0" max="30" step="0.1" value="10" aria-label="الاستطالة بالدرجات"></div>
+    <label for="cV">قوس الرؤية (ARCV) <output id="oCV"></output></label>
+    <div class="num"><input id="cV" type="range" min="0" max="25" step="0.1" value="7"><input id="cVn" type="number" min="0" max="25" step="0.1" value="7" aria-label="قوس الرؤية بالدرجات"></div>
+    <div class="presets">
+     <button class="btn2" data-p="15,11">هلال واضح</button>
+     <button class="btn2" data-p="11,8">حالة حدّية</button>
+     <button class="btn2" data-p="6,4">دون الحد</button>
+    </div>
+    <div class="ro" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+     <div><b id="cW"></b><span>عرض الهلال W</span></div>
+     <div><b id="cDaz"></b><span>فرق السمت التقريبي</span></div>
+    </div>
+   </div>
+   <div>
+    <div class="res"><h3>معيار عودة (2004)</h3><div class="cls" id="oCls"></div><div class="val" id="oVal"></div>
+     <div class="scl" id="oScl"></div><div class="ends"><span>−4</span><span>V</span><span>10</span></div></div>
+    <div class="res"><h3>معيار يالوب (1997)</h3><div class="cls" id="yCls"></div><div class="val" id="yVal"></div>
+     <div class="scl" id="yScl"></div><div class="ends"><span>−0.5</span><span>q</span><span>0.5</span></div></div>
+   </div>
+  </div>
+  <p class="note" style="margin-top:12px">العرض محسوب بالتقريب W = 15.5′ × (1 − cos ARCL)، أي بنصف قطر ظاهري وسطي للقمر. أدخل قوس الرؤية كما يراه الراصد (وهو ما يستعمله عودة)؛ وتضيف الحاسبة نحو 0.95° (اختلاف منظر القمر) لتقريبه إلى القوس المركزي الذي يستعمله يالوب. قد يختلف المعياران في الحالات الحدّية، وهذا طبيعي.</p>
+ </div>
+</section>
+
+<style>
+#west{background:var(--bg)}
+.wg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:start;margin-top:20px}
+.cities{display:grid;gap:6px;margin-top:8px}
+.city{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;align-items:center;background:none;border:0;padding:2px 0;font:inherit;color:var(--ink);text-align:start;cursor:pointer;min-height:44px}
+.city:hover .cb,.city:focus-visible .cb,.city.on .cb{outline:2px solid var(--acc);outline-offset:2px}
+.city.on .cn{color:var(--acc)}
+.cn{font-size:15px;line-height:1.3}
+.cn small{display:block;color:var(--mute);font-size:13px}
+.ct{display:flex;align-items:center;gap:8px}
+.cb{height:24px;border-radius:6px;flex:none;transition:width .2s}
+.cv{font-size:14px;white-space:nowrap;color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.facts div{background:var(--bg);border-radius:12px;padding:12px 14px}
+.facts b{display:block;font-family:"Noto Sans Arabic",Tahoma,sans-serif;font-size:clamp(24px,3.5vw,34px);color:var(--moon);line-height:1.15}
+.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.wg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="west">
+ <div class="wrap">
+  <h2>لماذا يرى الغرب الهلال أولاً؟</h2>
+  <div class="wg">
+   <div>
+    <p>يقع الاقتران في لحظة واحدة للعالم كله، لكن الشمس لا تغرب في كل مكان في اللحظة نفسها. الأرض تدور 360° في 24 ساعة، أي 15° في الساعة، فيتأخر الغروب نحو 4 دقائق مع كل درجة طول نتجه فيها غرباً.</p>
+    <div class="facts">
+     <div><b>ساعة</b><span>تأخر الغروب لكل 15° غرباً</span></div>
+     <div><b>≈ 0.5°</b><span>زيادة الاستطالة في كل ساعة</span></div>
+    </div>
+    <p>وفي هذه الساعات الإضافية يواصل القمر الابتعاد عن الشمس، فيكون عند الغروب في الأمريكتين أكبر عمراً وأبعد عن الشمس منه عند الغروب في الشرق الأوسط. لذلك تزيد فرص الرؤية كلما اتجهنا غرباً.<sup><a href="#r28">٢٨</a>،<a href="#r11">١١</a></sup></p>
+    <p>وعلى خرائط الرؤية يظهر ذلك منحنى مفتوحاً نحو الغرب: أول مكان تمكن فيه الرؤية عند طرفه الشرقي، وتتحسن الفرص داخله كلما اتجهنا غرباً.<sup><a href="#r29">٢٩</a></sup> وتُفضَّل أيضاً العروض المنخفضة القريبة من خط الاستواء،<sup><a href="#r8">٨</a></sup> ولهذا تجتمع الميزتان في هاواي: أقصى الغرب، وقرب من المدار.</p>
+   </div>
+   <div class="panel ctl2">
+    <label for="wAge">عمر القمر عند غروب الشمس في مكة <output id="oW"></output></label>
+    <input id="wAge" type="range" min="-12" max="30" step="0.5" value="6">
+    <div class="cities" id="wList"></div>
+    <p class="note" id="wMsg" style="margin:10px 0 0;color:var(--moon)" aria-live="polite"></p>
+    <p class="note" style="margin:6px 0 0">الألوان كما في «تقريب بحسب الاستطالة». اضغط على مدينة لتضبط محاكي السماء على عمر القمر عندها. تقريب يحسب الفرق من خطوط الطول وحدها، ويتجاهل اختلاف وقت الغروب بين العروض والفصول، وتغيّر سرعة القمر.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:20px}
+.cards{display:grid;gap:14px}
+.cards div{background:var(--band);border-radius:14px;padding:16px 18px}
+.cards h3{color:var(--moon);font-size:18px;margin-bottom:.3em}
+.cards p{margin:0;color:var(--mute);font-size:16px}
+.fig{background:var(--deep);border-radius:16px;padding:16px;position:sticky;top:80px}
+.fig svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.ch{grid-template-columns:1fr}.fig{position:static}}
+</style>
+<section class="band" id="challenges">
+ <div class="wrap">
+  <h2>تحديات الرصد في الميدان</h2>
+  <p>الهلال في أول ليلة خيط رفيع وباهت قرب الأفق، ولذلك تفشل محاولات كثيرة حتى حين يكون الهلال فوق الأفق فعلاً. معرفة هذه التحديات مسبقاً ترفع فرص النجاح، وتقلّل البلاغات الخاطئة.</p>
+  <div class="ch">
+   <div class="cards">
+    <div><h3>وهج الشفق وضعف الهواء قرب الأفق</h3><p>كلما رقّ الهلال كان أقرب إلى الشمس، فيضيع في وهج الشفق، ويخفت بمروره في طبقة سميكة من الهواء قرب الأفق، وتحجبه العوائق هناك.<sup><a href="#r7">٧</a></sup></p></div>
+    <div><h3>نافذة زمنية قصيرة</h3><p>يُرى الهلال الفتي من خلال شفق ساطع، ويغرب بعد الشمس بوقت قصير، لذلك فرصة الرصد دقائق معدودة.<sup><a href="#r8">٨</a></sup></p></div>
+    <div><h3>الغيم المنخفض والضباب الخفيف</h3><p>الجو يجب أن يكون صافياً فعلاً: طبقة رقيقة من الضباب أو الغبار فوق الأفق الغربي تكفي لإخفاء الهلال، حتى لو بدت السماء صافية فوق الرأس.<sup><a href="#r10">١٠</a></sup></p></div>
+    <div><h3>الموسم وزاوية الأفق</h3><p>في العروض الشمالية المتوسطة تكون الأشهر القريبة من الاعتدال الربيعي أنسب، لأن مسار الشمس والقمر (دائرة البروج) يصنع زاوية حادة مع الأفق الغربي، فيكون القمر أعلى بعد الغروب.<sup><a href="#r8">٨</a></sup> وحين تكون الزاوية مائلة يبقى القمر في جانب موضع الغروب وقريباً من الأفق، في الوهج.<sup><a href="#r11">١١</a></sup></p></div>
+    <div><h3>سرعة القمر وموقعه في مداره</h3><p>القمر عند الحضيض (أقرب نقطة من الأرض) يتحرك أسرع فيبتعد عن الشمس أسرع، وعندما يكون في أعلى أو أدنى نقطة عن دائرة البروج تكبر استطالته عند العمر نفسه.<sup><a href="#r7">٧</a>،<a href="#r8">٨</a></sup></p></div>
+    <div><h3>الخلط مع الكواكب</h3><p>كوكب الزهرة أو عطارد قرب الأفق الغربي قد يُظنّ هلالاً. وقد رجّح مركز الفلك الدولي أن بلاغات رؤية هلال شوال في بعض الدول الأفريقية سنة 2020 كانت للزهرة وعطارد.<sup><a href="#r13">١٣</a>،<a href="#r14">١٤</a></sup> ميّز الهلال بشكله المقوّس، لا بنقطة ضوء.</p></div>
+    <div><h3>حدود التنبؤ</h3><p>في خمس حملات رصد شارك فيها أكثر من 2000 راصد في أمريكا الشمالية، تبيّن أن القواعد القديمة (عمر القمر أو المكث وحده) غير موثوقة، وأن معيار يالوب دقيق بشكل معقول، وأن نموذج شيفر الفيزيائي كان الأدق.<sup><a href="#r9">٩</a></sup> المعايير تعطي احتمالاً، لا يقيناً.</p></div>
+   </div>
+   <div class="fig explore night">
+    <svg viewBox="0 0 400 260" style="direction:ltr" role="img" aria-label="أثر زاوية دائرة البروج على ارتفاع القمر بعد الغروب">
+     <defs>
+      <linearGradient id="esky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset=".55" stop-color="#2e3d57"/><stop offset=".85" stop-color="#b98a70"/><stop offset="1" stop-color="#eeb782"/></linearGradient>
+      <filter id="eblur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="1.8"/></filter>
+     </defs>
+     <rect width="400" height="200" fill="url(#esky)"/>
+     <g><circle cx="66.0" cy="67.9" r="0.55" fill="#fff" opacity="0.28"/><circle cx="86.4" cy="81.3" r="0.9" fill="#fff" opacity="0.15"/><circle cx="211.0" cy="80.8" r="0.35" fill="#fff" opacity="0.20"/><circle cx="234.1" cy="3.4" r="0.45" fill="#fff" opacity="0.83"/><circle cx="277.6" cy="37.5" r="0.7" fill="#fff" opacity="0.47"/><circle cx="13.6" cy="25.9" r="0.7" fill="#fff" opacity="0.57"/><circle cx="259.5" cy="101.2" r="0.35" fill="#fff" opacity="0.09"/><circle cx="327.0" cy="7.4" r="0.35" fill="#fff" opacity="0.52"/><circle cx="220.8" cy="27.4" r="0.7" fill="#fff" opacity="0.28"/><circle cx="266.0" cy="41.2" r="0.45" fill="#fff" opacity="0.21"/><circle cx="79.0" cy="65.8" r="0.9" fill="#fff" opacity="0.47"/><circle cx="28.4" cy="51.8" r="0.9" fill="#fff" opacity="0.49"/><circle cx="80.4" cy="99.1" r="0.9" fill="#fff" opacity="0.14"/><circle cx="146.1" cy="39.1" r="0.7" fill="#fff" opacity="0.33"/><circle cx="193.8" cy="19.6" r="0.35" fill="#fff" opacity="0.30"/><circle cx="286.4" cy="107.5" r="0.35" fill="#fff" opacity="0.12"/><circle cx="220.2" cy="75.4" r="0.45" fill="#fff" opacity="0.28"/><circle cx="127.5" cy="107.1" r="0.35" fill="#fff" opacity="0.08"/><circle cx="68.0" cy="27.9" r="0.55" fill="#fff" opacity="0.38"/><circle cx="238.9" cy="23.7" r="0.35" fill="#fff" opacity="0.30"/><circle cx="369.3" cy="11.3" r="0.7" fill="#fff" opacity="0.45"/><circle cx="273.3" cy="66.1" r="0.45" fill="#fff" opacity="0.27"/><circle cx="395.6" cy="104.5" r="0.9" fill="#fff" opacity="0.06"/><circle cx="138.6" cy="45.4" r="0.45" fill="#fff" opacity="0.58"/><circle cx="98.3" cy="52.0" r="0.7" fill="#fff" opacity="0.48"/><circle cx="309.6" cy="42.7" r="0.55" fill="#fff" opacity="0.20"/><circle cx="103.2" cy="22.0" r="0.7" fill="#fff" opacity="0.35"/><circle cx="157.8" cy="91.8" r="0.45" fill="#fff" opacity="0.30"/><circle cx="298.3" cy="42.2" r="0.55" fill="#fff" opacity="0.24"/><circle cx="260.1" cy="97.5" r="0.7" fill="#fff" opacity="0.08"/></g>
+     <path d="M0 198.4 L3.3 198.6 L6.7 199.1 L10.0 197.4 L13.3 199.4 L16.7 198.3 L20.0 197.7 L23.3 199.4 L26.7 198.6 L30.0 198.5 L33.3 199.5 L36.7 198.7 L40.0 198.0 L43.3 198.6 L46.7 198.2 L50.0 199.3 L53.3 199.3 L56.7 199.5 L60.0 199.0 L63.3 198.7 L66.7 199.3 L70.0 199.5 L73.3 200.0 L76.7 200.5 L80.0 200.3 L83.3 200.6 L86.7 201.2 L90.0 201.4 L93.3 201.0 L96.7 200.6 L100.0 201.0 L103.3 200.9 L106.7 201.1 L110.0 202.1 L113.3 200.8 L116.7 202.0 L120.0 202.0 L123.3 200.6 L126.7 201.3 L130.0 201.7 L133.3 200.6 L136.7 201.6 L140.0 202.7 L143.3 200.8 L146.7 201.9 L150.0 200.8 L153.3 201.9 L156.7 202.6 L160.0 201.0 L163.3 200.5 L166.7 200.5 L170.0 200.9 L173.3 200.2 L176.7 200.3 L180.0 200.6 L183.3 200.9 L186.7 200.5 L190.0 200.4 L193.3 200.5 L196.7 200.2 L200.0 200.5 L203.3 200.4 L206.7 200.9 L210.0 201.5 L213.3 200.4 L216.7 201.0 L220.0 201.0 L223.3 200.4 L226.7 200.5 L230.0 201.1 L233.3 201.1 L236.7 200.3 L240.0 200.7 L243.3 200.7 L246.7 200.2 L250.0 200.2 L253.3 200.1 L256.7 200.3 L260.0 200.5 L263.3 200.6 L266.7 200.7 L270.0 200.2 L273.3 200.2 L276.7 200.3 L280.0 200.1 L283.3 200.0 L286.7 199.9 L290.0 199.6 L293.3 199.5 L296.7 199.7 L300.0 198.4 L303.3 198.9 L306.7 198.5 L310.0 198.9 L313.3 198.4 L316.7 198.6 L320.0 199.2 L323.3 197.7 L326.7 199.0 L330.0 197.1 L333.3 199.3 L336.7 197.4 L340.0 197.5 L343.3 198.3 L346.7 197.7 L350.0 198.7 L353.3 197.3 L356.7 198.1 L360.0 198.7 L363.3 196.8 L366.7 198.4 L370.0 198.5 L373.3 197.4 L376.7 198.6 L380.0 198.0 L383.3 199.2 L386.7 198.3 L390.0 199.4 L393.3 199.8 L396.7 199.6 L400.0 200.0 V260 H0Z" fill="#07090e"/>
+     <circle cx="200" cy="222" r="10" fill="none" stroke="#f0bd86" stroke-opacity=".7" stroke-dasharray="2 3"/>
+     <text x="200" y="250" fill="#aab3c2" font-size="12" text-anchor="middle">الشمس تحت الأفق</text>
+     <line x1="200" y1="222" x2="244" y2="100" stroke="#e9e4d6" stroke-opacity=".5" stroke-dasharray="1 4"/>
+     <line x1="200" y1="222" x2="322" y2="165" stroke="#f0bd86" stroke-opacity=".6" stroke-dasharray="1 4"/>
+     <g transform="rotate(20 238 118)"><circle cx="238" cy="118" r="7" fill="#9fb2cc" opacity=".07"/><path d="M231 118 A7 7 0 0 0 245 118 A7 6.16 0 0 1 231 118Z" fill="#fff3d6" opacity=".55" filter="url(#eblur)"/><path d="M231 118 A7 7 0 0 0 245 118 A7 6.16 0 0 1 231 118Z" fill="#fbf4e2"/></g>
+     <g transform="rotate(65 305 172)"><circle cx="305" cy="172" r="7" fill="#9fb2cc" opacity=".07"/><path d="M298 172 A7 7 0 0 0 312 172 A7 6.16 0 0 1 298 172Z" fill="#fff3d6" opacity=".55" filter="url(#eblur)"/><path d="M298 172 A7 7 0 0 0 312 172 A7 6.16 0 0 1 298 172Z" fill="#fbf4e2"/></g>
+     <text class="hot" tabindex="0" role="button" data-tip="حين يصعد مسار القمر بحدة فوق الأفق يكون القمر أعلى عند الغروب، فيبتعد عن الوهج ويطول مكثه. هذا حال الأشهر القريبة من الاعتدال الربيعي في العروض الشمالية المتوسطة." x="226" y="92" fill="#d3d8e0" font-size="13" text-anchor="end">زاوية حادة: القمر أعلى</text>
+     <text class="hot" tabindex="0" role="button" data-tip="حين يميل المسار يبقى القمر قريباً من الأفق وفي جانب موضع الغروب، داخل الوهج، حتى لو كانت استطالته كبيرة." x="396" y="146" fill="#d3d8e0" font-size="13" text-anchor="end">زاوية مائلة</text>
+     <text x="396" y="162" fill="#d3d8e0" font-size="13" text-anchor="end">القمر قرب الأفق</text>
+     <text x="12" y="222" fill="#9aa3b1" font-size="12">الأفق الغربي</text>
+    </svg><p class="tip" aria-live="polite"></p>
+    <p class="note" style="margin:10px 0 0">القمران على البعد نفسه من الشمس، لكن الذي على المسار الأشد انحداراً أعلى عن الأفق وأبعد عن الوهج.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+#game{background:var(--band)}
+.gwrap{max-width:860px;margin:20px auto 0}
+.gbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.gfb{min-height:3.2em;margin-top:10px;font-size:16px}
+#gc{cursor:crosshair}
+</style>
+<section class="band" id="game">
+ <div class="wrap">
+  <h2>لعبة: أين الهلال؟</h2>
+  <p>في كل مشهد سماء بعد الغروب. اضغط على الهلال إن رأيته، أو اختر «لا يوجد هلال». احذر: بعض المشاهد فيها كوكب الزهرة أو أثر طائرة أو حافة غيمة مضاءة، وبعضها بلا هلال أصلاً.</p>
+  <div class="gwrap">
+   <canvas id="gc" aria-label="مشهد سماء الغروب؛ اضغط على موضع الهلال"></canvas>
+   <div class="gfb" id="gfb" aria-live="polite"></div>
+   <div class="gbar">
+    <span class="note" id="gScore"></span>
+    <span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn2" id="gNone">لا يوجد هلال</button><button class="btn" id="gNext" disabled>المشهد التالي</button></span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+#observe{background:var(--bg)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:20px;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--bg);border-radius:14px;padding:18px;font-size:16px;color:var(--mute)}
+.steps li::before{content:counter(s,arabic-indic);display:block;font-family:"Noto Sans Arabic",Tahoma,sans-serif;font-size:30px;color:var(--acc);line-height:1}
+.steps b{color:var(--ink);display:block;margin:6px 0 4px;font-size:17px}
+.warn{margin-top:20px;background:#3a1f17;border-radius:12px;padding:14px 18px;color:#ffd9c4}
+</style>
+<section class="band" id="observe">
+ <div class="wrap">
+  <h2>كيف تتحرّى الهلال بنفسك</h2>
+  <ol class="steps">
+   <li><b>راجع التوقعات</b>اعرف وقت الاقتران وعمر القمر والمكث في مدينتك، من مواقع فلكية معروفة، مثل مركز الفلك الدولي أو timeanddate أو المرصد البحري الأمريكي،<sup><a href="#r8">٨</a>،<a href="#r14">١٤</a></sup> وقارن بين أكثر من مصدر لتعرف هل الرؤية ممكنة بالعين أم بالمنظار أم مستحيلة.</li>
+   <li><b>راجع الطقس</b>المهم صفاء الأفق الغربي تحديداً؛ أي غيم منخفض أو ضباب فوقه قد يخفي الهلال.<sup><a href="#r10">١٠</a></sup></li>
+   <li><b>اختر المكان</b>أفق غربي منخفض مكشوف بلا مبانٍ ولا أضواء. المكان المرتفع أفضل، لأن الهواء بينك وبين القمر أقل، فيكون الشفق أعتم والهلال أوضح.<sup><a href="#r7">٧</a>،<a href="#r10">١٠</a></sup></li>
+   <li><b>اعرف أين تنظر</b>احضر قبل الغروب، وحدّد موضع غروب الشمس على الأفق؛ الهلال يكون فوقه وإلى جانبه، ويمكن معرفة اتجاهه وارتفاعه مسبقاً من برامج الفلك.<sup><a href="#r11">١١</a></sup></li>
+   <li><b>ابحث بالمنظار ثم بالعين</b>ابدأ بعد الغروب بنحو 10 إلى 15 دقيقة. امسح المنطقة بالمنظار بعد أن تغيب الشمس تماماً، فإذا وجدت الهلال فحاول رؤيته بالعين.<sup><a href="#r10">١٠</a>،<a href="#r11">١١</a></sup> المنظار بتكبير 10 فأكثر يحتاج حاملاً ثلاثياً ليثبت.<sup><a href="#r12">١٢</a></sup></li>
+   <li><b>دوّن ما رأيت</b>الوقت، والاتجاه بالنسبة لموضع الغروب، واتجاه تقوّس الهلال، وهل رأيته بالعين أم بالمنظار، وحالة الجو. هذه التفاصيل تسمح بمقارنة البلاغ بموقع القمر المحسوب، ثم أبلغ اللجنة المحلية.<sup><a href="#r15">١٥</a></sup></li>
+  </ol>
+  <div class="warn"><strong>تنبيه للسلامة:</strong> لا تنظر إلى الشمس، ولا توجّه المنظار أو التلسكوب نحو الأفق الغربي قبل غروبها تماماً، فقد يسبب ذلك تلفاً دائماً للعين.</div>
+ </div>
+</section>
+
+<style>
+.hadith{background:var(--band);border-inline-start:4px solid var(--acc);border-radius:12px;padding:16px 18px;margin:0 0 14px;font-size:19px;line-height:1.9;font-weight:600;font-family:"Noto Sans Arabic",Tahoma,sans-serif}
+.hadith small{display:block;font-weight:400;margin-top:6px;font-family:"Noto Sans Arabic",Tahoma,sans-serif;font-size:14px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:16px}
+.ctx{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ctx li{color:var(--mute);font-size:16px}
+.ctx b{color:var(--ink)}
+</style>
+<section class="band" id="sharia">
+ <div class="wrap">
+  <h2>خلفية شرعية موجزة</h2>
+  <p>يرتبط تحرّي الهلال بإثبات دخول الشهر القمري، وهذه خلاصة للسياق الشرعي مع مصادره. نعرض الأقوال دون ترجيح، والقرار في كل بلد لجهة الإفتاء أو لجنة الأهلة فيه.</p>
+  <div class="cols">
+   <div>
+    <div class="hadith">«صوموا لرؤيته وأفطروا لرؤيته، فإن غُبِّيَ عليكم فأكملوا عدّة شعبان ثلاثين»<small>البخاري (1909) ومسلم (1081)<sup><a href="#r16">١٦</a></sup></small></div>
+    <div class="hadith">«إنّا أمّةٌ أمّيّة لا نكتب ولا نحسب، الشهر هكذا وهكذا»<small>البخاري (1913) ومسلم (1080)، يعني مرة تسعة وعشرين ومرة ثلاثين<sup><a href="#r17">١٧</a></sup></small></div>
+   </div>
+   <ul class="ctx">
+    <li><b>طول الشهر:</b> 29 يوماً أو 30. يُتحرّى الهلال مساء التاسع والعشرين، فإن لم يُرَ أُكمل الشهر ثلاثين.<sup><a href="#r16">١٦</a>،<a href="#r17">١٧</a></sup></li>
+    <li><b>الشهادة:</b> قبل كثير من الفقهاء شهادة عدل واحد لدخول رمضان،<sup><a href="#r18">١٨</a>،<a href="#r19">١٩</a></sup> واشترطوا عدلين لهلال شوال،<sup><a href="#r20">٢٠</a></sup> مع تفاصيل تختلف بين المذاهب.<sup><a href="#r27">٢٧</a></sup></li>
+    <li><b>الحساب الفلكي:</b> ثلاثة أقوال: الرؤية وحدها، وهو القول الراجح قديماً، مع جواز الاستئناس بالحساب عند بعض المعاصرين؛<sup><a href="#r24">٢٤</a>،<a href="#r25">٢٥</a></sup> والحساب للنفي لا للإثبات، وهو قول السبكي؛<sup><a href="#r22">٢٢</a></sup> والحساب للإثبات، وهو قول القرضاوي والمجلس الفقهي لأمريكا الشمالية منذ 2006.<sup><a href="#r23">٢٣</a>،<a href="#r24">٢٤</a></sup></li>
+    <li><b>اختلاف المطالع:</b> الحنفية والمالكية والحنابلة لا يعتبرونه، والأصح عند الشافعية اعتباره استدلالاً بحديث كريب.<sup><a href="#r26">٢٦</a>،<a href="#r21">٢١</a></sup> وقرّر مجمع البحوث الإسلامية بالقاهرة توحيدها بين البلاد التي تشترك في جزء من ليلة الرؤية.<sup><a href="#r25">٢٥</a></sup></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<style>
+#quiz{background:var(--bg)}
+.q{background:var(--bg);border-radius:16px;padding:20px;max-width:760px}
+.q h3{font-size:19px;line-height:1.6}
+.opts{display:grid;gap:10px;margin:14px 0}
+.opts button{font:inherit;font-size:16px;text-align:start;color:var(--ink);background:var(--band);border:2px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;cursor:pointer}
+.opts button.ok{border-color:#6fbf7f;background:#183020}
+.opts button.no{border-color:#e0795f;background:#3a1d17}
+.fb{min-height:1.5em;color:var(--mute);font-size:16px}
+.qbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:600;background:var(--acc);color:#0b0e14;border:0;border-radius:24px;padding:10px 22px;min-height:44px;cursor:pointer}
+.btn:disabled{opacity:.4;cursor:default}
+</style>
+<section class="band" id="quiz">
+ <div class="wrap">
+  <h2>اختبر نفسك</h2>
+  <div class="q" id="qbox" aria-live="polite">
+   <p class="note" id="qnum"></p>
+   <h3 id="qtext"></h3>
+   <div class="opts" id="qopts"></div>
+   <p class="fb" id="qfb"></p>
+   <div class="qbar"><span id="qscore" class="note"></span><button class="btn" id="qnext" disabled>السؤال التالي</button></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#refs ol{padding-inline-start:1.6em;margin:0;display:grid;gap:10px;font-size:15px;color:var(--mute);list-style:arabic-indic}
+#refs li:target{color:var(--ink);background:var(--band);border-radius:8px}
+#refs a{overflow-wrap:anywhere}
+#refs h3{color:var(--moon);margin-top:24px}
+sup a{text-decoration:none;font-size:12px;padding-inline:1px}
+</style>
+<section class="band" id="refs">
+ <div class="wrap">
+  <h2>المصادر</h2>
+  <h3>فلكية ورصدية</h3>
+  <ol>
+   <li id="r1" value="1">Sky &amp; Telescope، «Seeking Thin Crescent Moons»: حدّ دانجون وأرقام أصغر هلال مرئي. <a href="https://skyandtelescope.org/observing/seeking-thin-crescent-moons/">skyandtelescope.org</a></li>
+   <li id="r2" value="2">Schaefer, B. E. (1991). Length of the lunar crescent. <i>QJRAS</i> 32, 265. <a href="https://ui.adsabs.harvard.edu/abs/1991QJRAS..32..265S/abstract">ADS</a></li>
+   <li id="r3" value="3">Sultan, A. H. (2007). First visibility of the lunar crescent: beyond Danjon's limit. <i>The Observatory</i> 127, 53–59 (يعرض مراجعة فاتوحي وزملائه إلى 7.5°). <a href="https://webspace.science.uu.nl/~gent0113/islam/downloads/sultan_2007.pdf">PDF</a></li>
+   <li id="r4" value="4">Ilyas, M. (1984). Limb shortening and the limiting elongation for the lunar crescent's visibility. <i>QJRAS</i> 25, 421. <a href="https://ui.adsabs.harvard.edu/abs/1984QJRAS..25..421I/abstract">ADS</a></li>
+   <li id="r5" value="5">Yallop, B. D. (1997). A Method for Predicting the First Sighting of the New Crescent Moon. NAO Technical Note 69. <a href="https://webspace.science.uu.nl/~gent0113/islam/downloads/naotn_69.pdf">PDF</a></li>
+   <li id="r6" value="6">Odeh, M. Sh. (2004). New criterion for lunar crescent visibility. <i>Experimental Astronomy</i> 18, 39–64. <a href="https://doi.org/10.1007/s10686-005-9002-5">DOI</a></li>
+   <li id="r7" value="7">Sky &amp; Telescope، «Young-Moon Hunting in 2005»: رؤية أوميرا في 24 مايو 1990 على استطالة 9.1°. <a href="https://skyandtelescope.org/stargazing-and-observing/young-moon-hunting-in-2005/">skyandtelescope.org</a></li>
+   <li id="r8" value="8">U.S. Naval Observatory، Crescent Moon Visibility. <a href="https://aa.usno.navy.mil/faq/crescent">aa.usno.navy.mil</a></li>
+   <li id="r9" value="9">Doggett, L. &amp; Schaefer, B. (1994). Lunar crescent visibility. <i>Icarus</i> 107, 388–403: نتائج خمس حملات «Moonwatch» شارك فيها أكثر من 2000 راصد. <a href="https://ui.adsabs.harvard.edu/abs/1994Icar..107..388D/abstract">ADS</a></li>
+   <li id="r10" value="10">Astronomy.com، نصائح لرصد القمر الفتي. <a href="https://www.astronomy.com/?p=39946">astronomy.com</a></li>
+   <li id="r11" value="11">EarthSky، Young moon visibility. <a href="https://earthsky.org/astronomy-essentials/young-moon-visibility">earthsky.org</a></li>
+   <li id="r12" value="12">NASA، Moon Viewing Tips. <a href="https://science.nasa.gov/moon/viewing-tips/">science.nasa.gov</a></li>
+   <li id="r13" value="13">The New Arab (2020)، مركز الفلك الدولي: احتمال الخلط بين الزهرة وعطارد وهلال شوال. <a href="https://www.newarab.com/news/did-muslim-countries-mistake-other-planets-eid-moon">newarab.com</a></li>
+   <li id="r14" value="14">timeanddate، Moon Sighting: Finding the Ramadan Date. <a href="https://timeanddate.com/calendar/moon-sighting-rules.html">timeanddate.com</a></li>
+   <li id="r15" value="15">Confirmation methodology for a lunar crescent sighting report (2023). <i>New Astronomy</i> 103, 102063. <a href="https://ui.adsabs.harvard.edu/abs/2023NewA..10302063F">ADS</a></li>
+   <li id="r28" value="28">EarthSky (2021)، See the young moon on February 12, 13 and 14: كلما اتجه الراصد غرباً زادت فرصة رؤية الهلال الفتي. <a href="https://earthsky.org/tonight/young-moon-feb-12-13-14-2021">earthsky.org</a></li>
+   <li id="r29" value="29">HM Nautical Almanac Office، Astronomical Information Sheet No. 95: منحنيات رؤية الهلال وأول مكان تمكن فيه الرؤية. <a href="https://webspace.science.uu.nl/~gent0113/islam/downloads/ais_95.pdf">PDF</a></li>
+  </ol>
+  <h3>حديثية</h3>
+  <ol start="16">
+   <li id="r16" value="16">صحيح البخاري 1909، صحيح مسلم 1081. <a href="https://sunnah.com/bukhari:1909">sunnah.com</a></li>
+   <li id="r17" value="17">صحيح البخاري 1913، صحيح مسلم 1080. <a href="https://sunnah.com/bukhari:1913">sunnah.com</a></li>
+   <li id="r18" value="18">سنن أبي داود 2342، باب شهادة الواحد على رؤية هلال رمضان. <a href="https://sunnah.com/abudawud:2342">sunnah.com</a></li>
+   <li id="r19" value="19">سنن أبي داود 2341، حديث الأعرابي (وفي وصله وإرساله كلام). <a href="https://dorar.net/h/wRlroxSW">الدرر السنية</a></li>
+   <li id="r20" value="20">سنن أبي داود 2338، باب شهادة رجلين على رؤية هلال شوال. <a href="https://sunnah.com/abudawud:2338">sunnah.com</a></li>
+   <li id="r21" value="21">صحيح مسلم 1087، حديث كريب. <a href="https://sunnah.com/muslim:1087">sunnah.com</a></li>
+  </ol>
+  <h3>فقهية</h3>
+  <ol start="22">
+   <li id="r22" value="22">تقي الدين السبكي، «العلم المنشور في إثبات الشهور» (ط. 1910)، وفتاوى السبكي. <a href="https://ismi.mpiwg-berlin.mpg.de/text/489923">بطاقة الكتاب</a></li>
+   <li id="r23" value="23">يوسف القرضاوي، «الحساب الفلكي وإثبات أوائل الشهور». <a href="https://digilib.feqhemoaser.com/wp-content/uploads/tainacan-items/330248/907673/2.pdf.pdf">PDF</a></li>
+   <li id="r24" value="24">Fiqh Council of North America (2006)، Astronomical Calculations: A Fiqhi Discussion، ويعرض فيه أيضاً قول الجمهور. <a href="https://islamonline.net/en/astronomical-calculations-a-fiqhi-discussion">islamonline.net</a></li>
+   <li id="r25" value="25">دار الإفتاء المصرية، فتوى 5397 «الاستئناس بالحسابات الفلكية» <a href="https://www.dar-alifta.org/ar/fatwa/details/16131">الرابط</a>، وفتوى 2345 في الحساب واختلاف المطالع <a href="https://www.dar-alifta.org/ar/fatwa/details/13817">الرابط</a></li>
+   <li id="r26" value="26">«تحرير مذاهب الفقهاء في مراعاة اختلاف مطالع الأهلة»، مجلة كلية الشريعة. <a href="https://fjhj.journals.ekb.eg/article_175831_c41ce3997dcc197d6d846c764abf2a2c.pdf">PDF</a></li>
+   <li id="r27" value="27">الموسوعة الفقهية، الدرر السنية: الشهادة على رؤية الهلال. <a href="https://dorar.net/feqhia/13405">dorar.net</a></li>
+  </ol>
+ </div>
+</section>
+
+<footer class="band" style="background:var(--band);color:var(--mute);font-size:15px">
+ <div class="wrap">
+  <p>هذا الموقع للتثقيف العام. القرار في إثبات دخول الشهر لجهات الإفتاء ولجان الأهلة المعتمدة في كل بلد.</p>
+  <p style="margin:0">مسودة أولى · الأرقام الفلكية تقريبية</p>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const ar=n=>n.toLocaleString('ar-EG',{maximumFractionDigits:0});
+// crescent path: lit limb toward bottom, f = illuminated fraction
+const cres=(cx,cy,r,f)=>{const ry=Math.abs(r*(1-2*f));const sw=f<.5?1:0;return `M${cx-r} ${cy} A${r} ${r} 0 0 0 ${cx+r} ${cy} A${r} ${ry} 0 0 ${sw} ${cx-r} ${cy}Z`};
+const rate=12.19/24;
+function draw(){
+ const h=+$('age').value, el=h*rate, rad=el*Math.PI/180, f=(1-Math.cos(rad))/2;
+ const d=Math.floor(h/24), hh=h%24;
+ $('ageTxt').textContent=d?`${ar(d)} يوم و${ar(hh)} ساعة`:`${ar(h)} ساعة`;
+ $('elTxt').textContent='≈ '+ar(el)+'°';
+ $('frTxt').textContent='≈ '+(f*100).toLocaleString('ar-EG',{maximumFractionDigits:1})+'٪';
+ // orbit view: sun at left (angle 180°). moon moves counterclockwise (to the east)
+ const a=Math.PI+rad*-1, mx=300+90*Math.cos(a), my=130+90*Math.sin(a)*-1;
+ const g=$('mbody'); g.setAttribute('transform',`translate(${mx} ${my})`);
+ // lit half faces sun: draw half disc toward sun direction
+ const sa=Math.atan2(130-my,30-mx)*180/Math.PI;
+ $('mlit').setAttribute('d','M0 -7 A7 7 0 0 0 0 7Z');
+ $('mlit').setAttribute('transform',`rotate(${sa+180})`);
+ $('mline').setAttribute('x2',mx);$('mline').setAttribute('y2',my);
+ const ar0=Math.PI, r2=40, x1=300+r2*Math.cos(ar0), y1=130, x2=300+r2*Math.cos(a), y2=130-r2*Math.sin(a);
+ $('arc').setAttribute('d',`M${x1} ${y1} A${r2} ${r2} 0 0 1 ${x2} ${y2}`);
+ const l=$('mlabel'); l.setAttribute('x',mx); l.setAttribute('y',my+(my>130?28:-18));
+ $('cpath').setAttribute('d',f<.002?'':cres(100,55,44,Math.min(f,.49)));
+ const v=$('verdict');
+ const s=el<7.5?['الرؤية مستحيلة: دون حدّ دانجون','#8a4b3c','#f6efd9']:el<10.5?['نادرة جداً، وتحتاج غالباً منظاراً','#d07a52','#1a0f0a']:['ممكنة في ظروف جيدة، وتسهل كلما زادت الاستطالة','#e9e4d6','#10141b'];
+ v.textContent=s[0];v.style.background=s[1];v.style.color=s[2];
+}
+$('age').addEventListener('input',draw);draw();
+
+const Q=[
+ ['ما الاقتران (المحاق)؟',['أن يكون القمر بين الأرض والشمس فيختفي وجهه المضيء عنّا','أن يكتمل القمر بدراً','أن يغرب القمر قبل الشمس'],0,'عند الاقتران يقع القمر بين الأرض والشمس، فلا يُرى منه شيء مضيء.'],
+ ['ولادة القمر فلكياً تعني أن الهلال صار مرئياً بالضرورة. صحيح أم خطأ؟',['صحيح','خطأ'],1,'يحتاج الهلال إلى ساعات بعد الاقتران ليصبح لامعاً بما يكفي ليُرى في وهج الشفق.'],
+ ['بكم درجة تزداد استطالة القمر عن الشمس يومياً في المتوسط؟',['نحو 1 درجة','نحو 12 درجة','نحو 30 درجة'],1,'يدور القمر 360 درجة بالنسبة للشمس في 29.53 يوماً، أي نحو 12.2 درجة يومياً.'],
+ ['ما أدنى استطالة تقريباً يمكن أن يُرى عندها هلال؟',['نحو 2 درجة','نحو 7 إلى 7.5 درجات','نحو 20 درجة'],1,'قدّر دانجون الحد بنحو 7 درجات، وراجعه فاتوحي وزملاؤه إلى نحو 7.5 درجات. دونه لا يتشكّل قوس مضيء يمكن رؤيته.'],
+ ['ما المقصود بالمكث؟',['المدة بين الاقتران والغروب','المدة بين غروب الشمس وغروب القمر','ارتفاع القمر عن الأفق'],1,'المكث هو المدة التي يبقى فيها القمر فوق الأفق بعد غروب الشمس، وهي وقت الرصد المتاح.'],
+ ['إذا غرب القمر قبل غروب الشمس في مساء الترائي، فإن رؤية الهلال:',['ممكنة بالتلسكوب','مستحيلة','ممكنة إذا كان الجو صافياً'],1,'المكث سالب، أي لا يبقى القمر فوق الأفق بعد الغروب، فلا يمكن رؤيته.'],
+ ['كم كان عمر أصغر هلال رُصد بالعين المجردة بشكل موثّق؟',['نحو 4 ساعات','نحو 15.5 ساعة','نحو 40 ساعة'],1,'رآه ستيفن أوميرا في مايو 1990 بعد 15 ساعة و32 دقيقة من الاقتران، وهي حالة استثنائية.'],
+ ['إلى أي جهة يكون الجانب المضيء (المقوّس) من الهلال؟',['نحو الشمس، أي نحو موضع الغروب','بعيداً عن الشمس','نحو الأعلى دائماً'],0,'الهلال جزء من وجه القمر المضاء بالشمس، فيكون تقوّسه المضيء متجهاً نحوها.'],
+ ['أي جرم سماوي يُخلط أحياناً بالهلال قرب الأفق الغربي؟',['كوكب الزهرة أو عطارد','نجم القطب','كوكب المشتري في منتصف السماء'],0,'الزهرة وعطارد يظهران قرب الأفق الغربي بعد الغروب، وقد نُسبت إليهما بلاغات رؤية خاطئة. الهلال قوس، لا نقطة ضوء.'],
+ ['لماذا يفيد الرصد من مكان مرتفع؟',['لأن القمر يقترب من الراصد','لأن الهواء بين الراصد والقمر أقل، فيكون الشفق أعتم والهلال أوضح','لأن الشمس تغرب أبكر'],1,'كلما قلّ الهواء في خط النظر قلّ الخفوت الجوي ووهج الشفق.'],
+ ['في العروض الشمالية المتوسطة، أي موسم أنسب عادةً لرؤية الهلال الفتي؟',['قرب الاعتدال الربيعي','قرب الاعتدال الخريفي','لا فرق بين المواسم'],0,'قرب الاعتدال الربيعي تصنع دائرة البروج زاوية حادة مع الأفق الغربي مساءً، فيكون القمر أعلى بعد الغروب.'],
+ ['لماذا تكون فرصة رؤية الهلال في كاليفورنيا أو هاواي أفضل منها في الشرق الأوسط في الليلة نفسها؟',['لأن الشمس تغرب هناك بعد ساعات، فيكون القمر أكبر عمراً وأبعد عن الشمس','لأن الهواء هناك أنقى دائماً','لأن القمر أقرب إلى الأرض هناك'],0,'يتأخر الغروب ساعة لكل 15° غرباً، وفي كل ساعة تزيد استطالة القمر نحو نصف درجة، فيصل الغرب إلى الغروب والهلال أوضح.'],
+ ['متى يُنصح ببدء استعمال المنظار في تحرّي الهلال؟',['قبل الغروب بقليل لتحديد الموضع','بعد غروب الشمس تماماً','في أي وقت'],1,'النظر إلى الشمس بمنظار قد يسبب تلفاً دائماً للعين.']
+];
+let i=0,score=0;
+function show(){
+ const [t,o]=Q[i];
+ $('qnum').textContent=`السؤال ${ar(i+1)} من ${ar(Q.length)}`;
+ $('qtext').textContent=t;$('qfb').textContent='';$('qnext').disabled=true;
+ $('qnext').textContent=i===Q.length-1?'النتيجة':'السؤال التالي';
+ $('qopts').innerHTML=o.map((x,k)=>`<button data-k="${k}">${x}</button>`).join('');
+ $('qscore').textContent=`النقاط: ${ar(score)}`;
+}
+$('qopts').addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b||$('qopts').dataset.done==='1')return;
+ const k=+b.dataset.k,[,,c,ex]=Q[i];
+ $('qopts').dataset.done='1';
+ [...$('qopts').children].forEach((x,j)=>{if(j===c)x.classList.add('ok');else if(j===k)x.classList.add('no')});
+ if(k===c)score++;
+ $('qfb').textContent=(k===c?'أحسنت. ':'ليس تماماً. ')+ex;
+ $('qscore').textContent=`النقاط: ${ar(score)}`;
+ $('qnext').disabled=false;$('qnext').focus({preventScroll:true});
+});
+$('qnext').addEventListener('click',()=>{
+ $('qopts').dataset.done='0';
+ if(i<Q.length-1){i++;show();return}
+ if(i===Q.length){i=0;score=0;show();return}
+ $('qnum').textContent='انتهى الاختبار';
+ $('qtext').textContent=`نتيجتك ${ar(score)} من ${ar(Q.length)}`;
+ $('qopts').innerHTML='';$('qfb').textContent=score===Q.length?'ممتاز! أنت جاهز لتحرّي هلال رمضان.':'راجع الأقسام أعلاه وأعد المحاولة.';
+ $('qnext').textContent='أعد الاختبار';i=Q.length;
+});
+show();
+}
+</script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const AR=(n,d=1)=>n.toLocaleString('ar-EG',{maximumFractionDigits:d,minimumFractionDigits:0});
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), lerp=(a,b,t)=>a+(b-a)*t;
+const mix=(c1,c2,t)=>c1.map((v,i)=>Math.round(lerp(v,c2[i],t)));
+const rgb=c=>`rgb(${c.join(',')})`, D=Math.PI/180;
+const W15=e=>15.5*(1-Math.cos(e*D));
+const poly=w=>-6.3226*w+0.7319*w*w-0.1018*w**3;
+const odehV=(v,w)=>v-(7.1651+poly(w)), yalQ=(v,w)=>(v+0.95-(11.8371+poly(w)))/10;
+const crescent=(r,f)=>new Path2D(`M${-r} 0 A${r} ${r} 0 0 0 ${r} 0 A${r} ${r*(1-2*f)} 0 0 1 ${-r} 0Z`);
+function paintSky(ctx,W,H,s,hy){
+ const k=cl(s/12);
+ const g=ctx.createLinearGradient(0,0,0,hy);
+ g.addColorStop(0,rgb(mix([40,66,112],[6,10,22],k)));g.addColorStop(.45,rgb(mix([96,124,160],[14,22,40],k)));g.addColorStop(.75,rgb(mix([176,170,170],[28,32,50],k)));g.addColorStop(.9,rgb(mix([226,170,126],[40,38,52],Math.pow(k,.8))));g.addColorStop(1,rgb(mix([244,196,140],[52,44,54],Math.pow(k,.8))));
+ ctx.fillStyle=g;ctx.fillRect(0,0,W,hy);
+ const gl=ctx.createRadialGradient(W*.42,hy,0,W*.42,hy,W*.55);gl.addColorStop(0,`rgba(255,205,140,${.55*(1-k)})`);gl.addColorStop(1,'rgba(255,160,100,0)');
+ ctx.fillStyle=gl;ctx.fillRect(0,0,W,hy);
+}
+const RIDGE=(()=>{const a=[];for(let i=0;i<=240;i++){const x=i/240;a.push(Math.sin(x*7.1)*.5+Math.sin(x*19.3+1)*.25+Math.sin(x*47+2)*.12+Math.sin(x*113+.5)*.05)}return a})();
+function ground(ctx,W,H,hy,k){
+ const hz=ctx.createLinearGradient(0,hy-H*.12,0,hy);hz.addColorStop(0,'rgba(240,190,140,0)');hz.addColorStop(1,`rgba(240,190,140,${.18*(1-k)})`);ctx.fillStyle=hz;ctx.fillRect(0,hy-H*.12,W,H*.12);
+ const layer=(off,amp,col)=>{ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(0,H);RIDGE.forEach((v,i)=>ctx.lineTo(W*i/240,hy+off-amp*H*(i%2?v:v*.98)));ctx.lineTo(W,H);ctx.fill()};
+ layer(-H*.01,.012,rgb(mix([52,60,78],[14,17,24],k)));layer(H*.008,.008,'#06080c');
+}
+function fit(cv,ratio){const W=cv.clientWidth,H=Math.round(W*ratio),d=window.devicePixelRatio||1;if(cv.width!==Math.round(W*d)||cv.height!==Math.round(H*d)){cv.width=Math.round(W*d);cv.height=Math.round(H*d)}cv.style.height=H+'px';const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);return [c,W,H]}
+
+/* ---- sky simulator ---- */
+const RATE=0.18, stars=Array.from({length:140},()=>[Math.random(),Math.pow(Math.random(),1.4)*.75,.25+Math.random()*.75,Math.random()<.85?.8:1.4]);
+const hzTxt=['صافٍ','متوسط','مغبرّ'];
+function sstate(){
+ const age=+$('sAge').value,th=+$('sAng').value,t=+$('sT').value,hz=+$('sHz').value;
+ const e=age*12.19/24, arcv=e*Math.sin(th*D), dx=e*Math.cos(th*D), s=RATE*t, hm=arcv-RATE*t, lag=arcv/RATE, w=W15(e), V=odehV(arcv,w);
+ const Ve=V-hz*1.6*(1+ (1-cl(hm/8)));
+ const T=Math.pow(cl(s/5),.6)*cl(hm/1.5);
+ return {age,th,t,hz,e,arcv,dx,s,hm,lag,w,V,eye:cl((Ve-2)/3.65)*T,aid:cl((Ve+.96)/2.96)*T};
+}
+let SS=null;
+function sdraw(){
+ const st=SS=sstate(), cv=$('skyc'); const [c,W,H]=fit(cv,.58); const hy=H*.84, ppd=W/24, sx=W*.42, k=cl(st.s/12);
+ c.clearRect(0,0,W,H); paintSky(c,W,H,st.s,hy);
+ c.fillStyle='#fff';stars.forEach(([x,y,b,z])=>{const a=cl((st.s-4)/7)*b*(1-y*.6);if(a>.02){c.globalAlpha=a;c.beginPath();c.arc(x*W,y*hy,z*.6,0,7);c.fill()}});c.globalAlpha=1;
+ const mx=sx+st.dx*ppd, my=hy-st.hm*ppd, r=Math.max(ppd*.42,8);
+ if(st.hm>-.4){
+  const a=$('sBino').checked?Math.max(st.eye,st.aid):st.eye;
+  const ang=Math.atan2(hy+st.s*ppd-my,sx-mx);
+  c.save();c.translate(mx,my);c.rotate(ang-Math.PI/2);
+  const f=Math.max((1-Math.cos(st.e*D))/2,.035);
+  c.fillStyle=`rgba(160,180,210,${.07*cl(a*1.6)*cl((st.s-3)/5)})`;c.beginPath();c.arc(0,0,r,0,7);c.fill();
+  c.shadowColor='rgba(255,240,210,.9)';c.shadowBlur=6+a*10;c.fillStyle=`rgba(255,246,226,${cl(a*1.6)})`;c.fill(crescent(r,f));c.restore();
+ }
+ if($('sPos').checked&&st.hm>-.4){c.setLineDash([4,4]);c.strokeStyle='rgba(240,138,93,.9)';c.lineWidth=1.5;c.beginPath();c.arc(mx,my,r*2.2,0,7);c.stroke();c.setLineDash([])}
+ ground(c,W,H,hy,k);
+ c.fillStyle='rgba(255,217,196,.9)';c.font='13px "Noto Sans Arabic",Tahoma,sans-serif';c.textAlign='center';c.fillText('موضع غروب الشمس',sx,hy+H*.1);
+ c.fillRect(sx-1,hy-2,2,8);
+ // readouts
+ $('oT').textContent=AR(st.t,0)+' دقيقة';$('oAge').textContent=AR(st.age)+' ساعة';$('oAng').textContent=AR(st.th,0)+'°';$('oHz').textContent=hzTxt[st.hz];
+ $('rS').textContent=AR(st.s)+'°';$('rH').textContent=st.hm>0?AR(st.hm)+'°':'تحت الأفق';$('rL').textContent=AR(st.lag,0)+' د';
+ $('rE').textContent=AR(st.e)+'°';$('rW').textContent=AR(st.w,2)+'′';$('rB').textContent=AR(st.lag*4/9,0)+' د';
+ const v=$('sVerd');let m;
+ if(st.hm<=0)m=['غرب القمر. لا رؤية بعد هذا الوقت.','#3a1f17','#ffd9c4'];
+ else if(st.eye>.5)m=['يُرى بالعين المجردة الآن','#f6efd9','#10202a'];
+ else if(st.aid>.5)m=[$('sBino').checked?'يُرى بالمنظار الآن':'لا يُرى بالعين الآن، جرّب المنظار','#e9b07a','#1a0f0a'];
+ else if(st.s<2)m=['السماء ما زالت شديدة الإضاءة','#2a4a58','#f1ece0'];
+ else m=['لا يُرى الآن','#2a4a58','#f1ece0'];
+ v.textContent=m[0];v.style.background=m[1];v.style.color=m[2];
+}
+['sT','sAge','sAng','sHz','sBino','sPos'].forEach(id=>$(id).addEventListener('input',sdraw));
+const roSky=new ResizeObserver(sdraw);roSky.observe($('skyc'));
+
+/* ---- calculator ---- */
+const OD=[[-1e9,-.96,'غير مرئي حتى بالأداة البصرية','#8a4b3c'],[-.96,2,'مرئي بالأداة البصرية فقط','#d07a52'],[2,5.65,'مرئي بالأداة البصرية، وقد يُرى بالعين','#e9b07a'],[5.65,1e9,'مرئي بالعين المجردة','#e9e4d6']];
+const YA=[[-1e9,-.293,'F: غير مرئي، دون حدّ دانجون','#5a2e25'],[-.293,-.232,'E: غير مرئي حتى بالتلسكوب','#8a4b3c'],[-.232,-.160,'D: يحتاج أداة بصرية','#d07a52'],[-.160,-.014,'C: قد يحتاج أداة بصرية لإيجاده','#e3a06c'],[-.014,.216,'B: مرئي بالعين في ظروف مثالية','#efd2a8'],[.216,1e9,'A: سهل الرؤية بالعين','#e9e4d6']];
+function scale(el,zones,lo,hi,val){
+ el.innerHTML=zones.map(([a,b,,col])=>{const w=(Math.min(b,hi)-Math.max(a,lo))/(hi-lo)*100;return w>0?`<span style="width:${w}%;background:${col}"></span>`:''}).join('')+`<i class="mk" style="left:${cl((val-lo)/(hi-lo),0,1)*100}%"></i>`;
+}
+const pick=(z,v)=>z.find(([a,b])=>v>=a&&v<b);
+function calc(){
+ const e=+$('cE').value,v=Math.min(+$('cV').value,e);
+ const w=W15(e),V=odehV(v,w),q=yalQ(v,w),daz=Math.acos(cl(Math.cos(e*D)/Math.cos(v*D),-1,1))/D;
+ $('oCE').textContent=AR(e)+'°';$('oCV').textContent=AR(v)+'°'+(v<+$('cV').value?' (لا يزيد على الاستطالة)':'');
+ $('cW').textContent=AR(w,2)+'′';$('cDaz').textContent=AR(daz)+'°';
+ $('oCls').textContent=pick(OD,V)[2];$('oVal').textContent='V = '+V.toFixed(2);scale($('oScl'),OD,-4,10,V);
+ $('yCls').textContent=pick(YA,q)[2];$('yVal').textContent='q = '+q.toFixed(3);scale($('yScl'),YA,-.5,.5,q);
+}
+const link=(a,b)=>{$(a).addEventListener('input',()=>{$(b).value=$(a).value;calc()});$(b).addEventListener('input',()=>{$(a).value=$(b).value;calc()})};
+link('cE','cEn');link('cV','cVn');
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{const [e,v]=b.dataset.p.split(',');$('cE').value=$('cEn').value=e;$('cV').value=$('cVn').value=v;calc()}));
+$('toCalc').addEventListener('click',()=>{const e=SS.e.toFixed(1),v=SS.arcv.toFixed(1);$('cE').value=$('cEn').value=e;$('cV').value=$('cVn').value=v;calc();const m=$('toCalcMsg');m.innerHTML='';const t=document.createElement('span');t.textContent=`نُقلت القيم: الاستطالة ${AR(+e)}° وقوس الرؤية ${AR(+v)}°. `;const l=document.createElement('a');l.href='#calc';l.textContent='انظر النتيجة';m.append(t,l)});
+calc();
+
+/* ---- spot the crescent ---- */
+const N=8;let round=0,score=0,sc=null,done=false,tap=null;
+const R=()=>Math.random();
+function newScene(){
+ const s=1.5+R()*6, moon=R()<.7, items=[];
+ const far=(x,y)=>items.every(o=>Math.hypot(o.x-x,o.y-y)>.14);
+ const place=()=>{let x,y,i=0;do{x=.12+R()*.76;y=.35+R()*.42;i++}while(!far(x,y)&&i<40);return [x,y]};
+ if(moon){const [x,y]=place();items.push({t:'moon',x,y,r:.012+R()*.008,a:.55+R()*.4,f:.05+R()*.05})}
+ if(R()<.5||!moon){const [x,y]=place();items.push({t:'venus',x,y})}
+ if(R()<.4){const [x,y]=place();items.push({t:'trail',x,y,dx:.08+R()*.1,dy:-.03-R()*.05})}
+ if(R()<.4){const [x,y]=place();items.push({t:'cloud',x,y:Math.max(y,.6),w:.09+R()*.08})}
+ sc={s,items,moon,st:Array.from({length:90},()=>[R(),Math.pow(R(),1.4)*.7,.2+R()*.7])};done=false;tap=null;
+ $('gfb').textContent='';$('gNext').disabled=true;$('gNone').disabled=false;
+ $('gScore').textContent=`المشهد ${AR(round+1,0)} من ${AR(N,0)} · النقاط ${AR(score,0)}`;
+ gdraw();
+}
+const names={venus:'كوكب الزهرة: نقطة ضوء لامعة، لا قوس.',trail:'أثر طائرة: خط مستقيم يضيئه الشفق.',cloud:'حافة غيمة مضاءة: لمعانها منتشر وليس قوساً حاداً.'};
+const short={venus:'الزهرة',trail:'أثر طائرة',cloud:'حافة غيمة',moon:'الهلال'};
+function gdraw(){
+ if(!sc)return; const [c,W,H]=fit($('gc'),.56), hy=H*.86, k=cl(sc.s/12);
+ c.clearRect(0,0,W,H);paintSky(c,W,H,sc.s,hy);
+ c.fillStyle='#fff';sc.st.forEach(([x,y,b])=>{const a=cl((sc.s-4)/7)*b;if(a>.02){c.globalAlpha=a;c.beginPath();c.arc(x*W,y*hy,.6,0,7);c.fill()}});c.globalAlpha=1;
+ sc.items.forEach(o=>{const x=o.x*W,y=o.y*H;
+  if(o.t==='moon'){const r=o.r*W,ang=Math.atan2(hy+H*.2-y,W*.42-x);c.save();c.translate(x,y);c.rotate(ang-Math.PI/2);c.fillStyle=`rgba(160,180,210,${.05*o.a})`;c.beginPath();c.arc(0,0,r,0,7);c.fill();c.shadowColor='rgba(255,240,210,.8)';c.shadowBlur=8;c.fillStyle=`rgba(255,246,226,${o.a})`;c.fill(crescent(r,o.f*.7));c.restore()}
+  if(o.t==='venus'){const g=c.createRadialGradient(x,y,0,x,y,9);g.addColorStop(0,'rgba(255,255,245,1)');g.addColorStop(.3,'rgba(255,250,230,.8)');g.addColorStop(1,'rgba(255,250,230,0)');c.fillStyle=g;c.beginPath();c.arc(x,y,9,0,7);c.fill()}
+  if(o.t==='trail'){const g=c.createLinearGradient(x,y,x+o.dx*W,y+o.dy*H);g.addColorStop(0,'rgba(255,226,200,0)');g.addColorStop(.3,'rgba(255,226,200,.45)');g.addColorStop(1,'rgba(255,226,200,.1)');c.strokeStyle=g;c.lineWidth=1.4;c.lineCap='round';c.beginPath();c.moveTo(x,y);c.lineTo(x+o.dx*W,y+o.dy*H);c.stroke()}
+  if(o.t==='cloud'){const base=mix([96,92,104],[26,26,38],k),lit=mix([236,170,124],[90,70,70],k);for(let j=0;j<14;j++){const bx=x+(j/13-.5)*o.w*W*1.6,by=y+Math.sin(j*1.7)*o.w*W*.03,br=o.w*W*(.32+.1*Math.sin(j*2.3));c.save();c.translate(bx,by);c.scale(1,.42);const g=c.createRadialGradient(0,0,0,0,0,br);g.addColorStop(0,`rgba(${base.join(',')},.42)`);g.addColorStop(1,`rgba(${base.join(',')},0)`);c.fillStyle=g;c.fillRect(-br,-br,br*2,br*2);c.restore()}const lg=c.createLinearGradient(0,y,0,y+o.w*W*.18);lg.addColorStop(0,`rgba(${lit.join(',')},0)`);lg.addColorStop(1,`rgba(${lit.join(',')},.35)`);c.fillStyle=lg;c.beginPath();c.ellipse(x,y+o.w*W*.06,o.w*W*.9,o.w*W*.14,0,0,7);c.fill()}
+ });
+ ground(c,W,H,hy,k);
+ if(done){c.font='14px "Noto Sans Arabic",Tahoma,sans-serif';c.textAlign='center';
+  sc.items.forEach(o=>{const x=o.x*W,y=o.y*H;c.strokeStyle=o.t==='moon'?'#9fd3a8':'#f08a5d';c.lineWidth=2;c.beginPath();c.arc(x,y,22,0,7);c.stroke();c.fillStyle=c.strokeStyle;c.fillText(short[o.t],x,y-28)});
+  if(tap){c.fillStyle='#fff';c.beginPath();c.arc(tap[0]*W,tap[1]*H,4,0,7);c.fill()}}
+}
+function finish(ok,msg){done=true;if(ok)score++;$('gfb').textContent=(ok?'أحسنت. ':'ليس تماماً. ')+msg;$('gNext').disabled=false;$('gNone').disabled=true;
+ $('gNext').textContent=round===N-1?'النتيجة':'المشهد التالي';$('gScore').textContent=`المشهد ${AR(round+1,0)} من ${AR(N,0)} · النقاط ${AR(score,0)}`;gdraw();$('gNext').focus({preventScroll:true})}
+$('gc').addEventListener('click',ev=>{
+ if(done||!sc)return; const b=$('gc').getBoundingClientRect(),x=(ev.clientX-b.left)/b.width,y=(ev.clientY-b.top)/b.height;tap=[x,y];
+ const W=b.width,H=b.height,near=sc.items.map(o=>[o,Math.hypot((o.x-x)*W,(o.y-y)*H)]).sort((a,b)=>a[1]-b[1])[0];
+ if(near&&near[1]<30){const o=near[0];if(o.t==='moon')finish(true,'هذا هو الهلال: قوس رفيع تقوّسه متجه نحو موضع غروب الشمس.');else finish(false,'هذا '+names[o.t]+(sc.moon?' الهلال محدَّد بالدائرة الخضراء.':' ولا يوجد هلال في هذا المشهد.'))}
+ else finish(false,sc.moon?'لا شيء هنا. الهلال محدَّد بالدائرة الخضراء؛ ابحث قرب موضع الغروب وفوقه.':'لا يوجد هلال في هذا المشهد أصلاً. أحياناً يكون الجواب الصحيح أن الهلال لم يُرَ.');
+});
+$('gNone').addEventListener('click',()=>{if(done||!sc)return;finish(!sc.moon,sc.moon?'كان هناك هلال باهت، وهو محدَّد بالدائرة الخضراء.':'صحيح، لا يوجد هلال. الأجسام المحدَّدة قد تُظنّ هلالاً.')});
+$('gNext').addEventListener('click',()=>{
+ if(round===N-1&&done){round=N;sc=null;const [c,W,H]=fit($('gc'),.56);c.fillStyle='#152238';c.fillRect(0,0,W,H);c.fillStyle='#f6efd9';c.textAlign='center';c.font='600 26px "Noto Sans Arabic",Tahoma,sans-serif';c.fillText(`نتيجتك ${AR(score,0)} من ${AR(N,0)}`,W/2,H/2);
+  $('gfb').textContent=score>=6?'عين راصد! تذكّر أن الرؤية الحقيقية أصعب من الشاشة.':'التمييز بين الهلال والزهرة والغيوم يحتاج تدريباً. أعد المحاولة.';$('gNext').textContent='العب مجدداً';$('gNone').disabled=true;return}
+ if(round>=N){round=0;score=0;$('gNext').textContent='المشهد التالي';newScene();return}
+ round++;newScene();
+});
+const roGame=new ResizeObserver(gdraw);roGame.observe($('gc'));
+newScene();
+
+/* ---- west vs east ---- */
+const CITIES=[['مكة',39.8],['القاهرة',31.2],['إسطنبول',29.0],['لندن',-0.1],['الرباط',-6.8],['تورنتو',-79.4],['شيكاغو',-87.6],['لوس أنجلوس',-118.2],['فانكوفر',-123.1],['هونولولو',-157.9]];
+let wSel=-1;
+function west(){
+ const b=+$('wAge').value;
+ $('oW').textContent=b<0?'قبل الاقتران بـ'+AR(-b)+' ساعة':AR(b)+' ساعة';
+ $('wList').innerHTML=CITIES.map(([n,lon],i)=>{const dt=(39.8-lon)/15,age=b+dt,e=age*12.19/24;
+  const col=age<=0?['#2a313d','#ece9e2']:e<7.5?['#8a4b3c','#f6efd9']:e<10.5?['#d07a52','#1a0f0a']:['#e9e4d6','#10141b'];
+  const w=age<=0?4:cl(e/20,.04,1)*70, txt=age<=0?'قبل الاقتران':`${AR(age)} ساعة، ${AR(e)}°`;
+  const sub=Math.abs(dt)<.05?'المرجع':(dt>0?'+':'−')+AR(Math.abs(dt))+' س عن مكة';
+  return `<button class="city${i===wSel?' on':''}" data-i="${i}" data-age="${age}"><span class="cn">${n}<small>${sub}</small></span><span class="ct"><span class="cb" style="width:${w}%;background:${col[0]}"></span><span class="cv">${txt}</span></span></button>`}).join('');
+}
+$('wAge').addEventListener('input',west);
+$('wList').addEventListener('click',e=>{const b=e.target.closest('.city');if(!b)return;wSel=+b.dataset.i;const a=+b.dataset.age;
+ $('sAge').value=Math.min(48,Math.max(6,a));sdraw();west();
+ $('wMsg').innerHTML='';const t=document.createElement('span');t.textContent=`ضُبط محاكي السماء على عمر ${AR(+$('sAge').value)} ساعة (${CITIES[wSel][0]}). `;const l=document.createElement('a');l.href='#skysim';l.textContent='افتح المحاكي';$('wMsg').append(t,l)});
+west();
+
+/* ---- explore labels ---- */
+document.querySelectorAll('[data-tip]').forEach(el=>{
+ const show=()=>{const box=el.closest('.explore').querySelector('.tip');box.textContent=el.dataset.tip;el.closest('.explore').querySelectorAll('.hot.on').forEach(x=>x.classList.remove('on'));el.classList.add('on')};
+ el.addEventListener('click',show);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}});
+});
+}
+</script>
+<script>
+{
+const links=[...document.querySelectorAll('nav a')].filter(l=>l.hash),bar=document.querySelector('nav .scroll');
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const a=links.find(l=>l.hash==='#'+e.target.id);if(!a)return;links.forEach(l=>l.classList.toggle('on',l===a));const r=a.getBoundingClientRect(),br=bar.getBoundingClientRect();if(r.left<br.left||r.right>br.right)bar.scrollBy({left:r.left-br.left-(br.width-r.width)/2,behavior:'smooth'})})},{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(l=>{const t=document.querySelector(l.hash);if(t)spy.observe(t)});
+}
+</script>
+</body>
+</html>
